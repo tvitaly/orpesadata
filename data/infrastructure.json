@@ -1251,7 +1251,381 @@
           }
         ]
       }
-    }
+    },
+    "scheduled": [
+      {
+        "id": "scheduled_01",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-04",
+          "to": "2026-12-04"
+        },
+        "updateBadge": {
+          "key": "Biblioteca_scheduled_01_mx99jy88_57",
+          "enabled": true,
+          "anchor": [
+            0.91,
+            0.17
+          ]
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Música y talleres navideños",
+                  "en": "Christmas Music and Workshops",
+                  "de": "Weihnachtsmusik und Workshops",
+                  "fr": "Musique et ateliers de Noël",
+                  "it": "Musica e laboratori natalizi",
+                  "ru": "Рождественская музыка и мастер-классы",
+                  "uk": "Різдвяна музика та майстер-класи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Actuaciones musicales y sesiones de DJ frente a la biblioteca. Talleres infantiles en la sala de Turismo, en la planta baja de la biblioteca.",
+                  "en": "Live music and DJ sets outside the library. Children's workshops in the Tourism Room on the ground floor of the library.",
+                  "de": "Musikauftritte und DJ-Sets vor der Bibliothek. Kinderworkshops im Tourismusraum im Erdgeschoss der Bibliothek.",
+                  "fr": "Animations musicales et DJ devant la bibliothèque. Ateliers pour enfants dans la salle du tourisme au rez-de-chaussée de la bibliothèque.",
+                  "it": "Musica dal vivo e DJ davanti alla biblioteca. Laboratori per bambini nella sala Turismo al piano terra della biblioteca.",
+                  "ru": "Музыкальные выступления и диджеи перед библиотекой. Детские мастер-классы в помещении туристического отдела на нижнем этаже библиотеки.",
+                  "uk": "Музичні виступи та діджеї перед бібліотекою. Дитячі майстер-класи в приміщенні туристичного відділу на першому поверсі бібліотеки."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Viernes, 4 de diciembre",
+                  "en": "Friday, 4 December",
+                  "de": "Freitag, 4. Dezember",
+                  "fr": "Vendredi 4 décembre",
+                  "it": "Venerdì 4 dicembre",
+                  "ru": "Пятница, 4 декабря",
+                  "uk": "П’ятниця, 4 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "13:00 Vermut de bienvenida con Anthony Viana\n21:00 Tardeo de rumba con Retales\n22:00 DJ Adrián Alonso",
+                  "en": "13:00 Welcome aperitif with Anthony Viana\n21:00 Rumba party with Retales\n22:00 DJ Adrián Alonso",
+                  "de": "13:00 Begrüßungsaperitif mit Anthony Viana\n21:00 Rumba-Party mit Retales\n22:00 DJ Adrián Alonso",
+                  "fr": "13:00 Apéritif de bienvenue avec Anthony Viana\n21:00 Ambiance rumba avec Retales\n22:00 DJ Adrián Alonso",
+                  "it": "13:00 Aperitivo di benvenuto con Anthony Viana\n21:00 Festa di rumba con Retales\n22:00 DJ Adrián Alonso",
+                  "ru": "13:00 Приветственный аперитив с Anthony Viana\n21:00 Музыкальная вечеринка с группой Retales (румба)\n22:00 DJ Adrián Alonso",
+                  "uk": "13:00 Вітальний аперитив з Anthony Viana\n21:00 Музична вечірка з гуртом Retales (румба)\n22:00 DJ Adrián Alonso"
+                }
+              }
+            ],
+            "image": "media/cards/Bibl_Cr_card.jpg"
+          },
+          "icon": "media/icons/Cristmas.png"
+        }
+      },
+      {
+        "id": "scheduled_02",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-05",
+          "to": "2026-12-05"
+        },
+        "updateBadge": {
+          "key": "Biblioteca_scheduled_02_mx99q29z_5o",
+          "enabled": true,
+          "anchor": [
+            0.93,
+            0.13
+          ]
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Música y talleres navideños",
+                  "en": "Christmas Music and Workshops",
+                  "de": "Weihnachtsmusik und Workshops",
+                  "fr": "Musique et ateliers de Noël",
+                  "it": "Musica e laboratori natalizi",
+                  "ru": "Рождественская музыка и мастер-классы",
+                  "uk": "Різдвяна музика та майстер-класи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Actuaciones musicales y sesiones de DJ frente a la biblioteca. Talleres infantiles en la sala de Turismo, en la planta baja de la biblioteca.",
+                  "en": "Live music and DJ sets outside the library. Children's workshops in the Tourism Room on the ground floor of the library.",
+                  "de": "Musikauftritte und DJ-Sets vor der Bibliothek. Kinderworkshops im Tourismusraum im Erdgeschoss der Bibliothek.",
+                  "fr": "Animations musicales et DJ devant la bibliothèque. Ateliers pour enfants dans la salle du tourisme au rez-de-chaussée de la bibliothèque.",
+                  "it": "Musica dal vivo e DJ davanti alla biblioteca. Laboratori per bambini nella sala Turismo al piano terra della biblioteca.",
+                  "ru": "Музыкальные выступления и диджеи перед библиотекой. Детские мастер-классы в помещении туристического отдела на нижнем этаже библиотеки.",
+                  "uk": "Музичні виступи та діджеї перед бібліотекою. Дитячі майстер-класи в приміщенні туристичного відділу на першому поверсі бібліотеки."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Sábado, 5 de diciembre",
+                  "en": "Saturday, 5 December",
+                  "de": "Samstag, 5. Dezember",
+                  "fr": "Samedi 5 décembre",
+                  "it": "Sabato 5 dicembre",
+                  "ru": "Суббота, 5 декабря",
+                  "uk": "Субота, 5 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "11:00 Talleres infantiles en la sala de Turismo de la biblioteca\n13:00 Vermut navideño con DJ David Serrano\n17:00 Talleres infantiles en la sala de Turismo de la biblioteca\n20:30 Nacho DJ",
+                  "en": "11:00 Children's workshops in the library's Tourism Room\n13:00 Christmas aperitif with DJ David Serrano\n17:00 Children's workshops in the library's Tourism Room\n20:30 Nacho DJ",
+                  "de": "11:00 Kinderworkshops im Tourismusraum der Bibliothek\n13:00 Weihnachtsaperitif mit DJ David Serrano\n17:00 Kinderworkshops im Tourismusraum der Bibliothek\n20:30 Nacho DJ",
+                  "fr": "11:00 Ateliers pour enfants dans la salle du tourisme de la bibliothèque\n13:00 Apéritif de Noël avec DJ David Serrano\n17:00 Ateliers pour enfants dans la salle du tourisme de la bibliothèque\n20:30 Nacho DJ",
+                  "it": "11:00 Laboratori per bambini nella sala Turismo della biblioteca\n13:00 Aperitivo natalizio con DJ David Serrano\n17:00 Laboratori per bambini nella sala Turismo della biblioteca\n20:30 Nacho DJ",
+                  "ru": "11:00 Детские мастер-классы в туристическом отделе библиотеки\n13:00 Рождественский аперитив с DJ David Serrano\n17:00 Детские мастер-классы в туристическом отделе библиотеки\n20:30 Nacho DJ",
+                  "uk": "11:00 Дитячі майстер-класи в туристичному відділі бібліотеки\n13:00 Різдвяний аперитив із DJ David Serrano\n17:00 Дитячі майстер-класи в туристичному відділі бібліотеки\n20:30 Nacho DJ"
+                }
+              }
+            ],
+            "image": "media/cards/Bibl_Cr_card.jpg"
+          },
+          "icon": "media/icons/Cristmas.png"
+        }
+      },
+      {
+        "id": "scheduled_03",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-06",
+          "to": "2026-12-06"
+        },
+        "updateBadge": {
+          "key": "Biblioteca_scheduled_03_mx99vrde_6p",
+          "enabled": true
+        },
+        "override": {
+          "icon": "media/icons/Cristmas.png",
+          "card": {
+            "image": "media/cards/Bibl_Cr_card.jpg",
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Música y talleres navideños",
+                  "en": "Christmas Music and Workshops",
+                  "de": "Weihnachtsmusik und Workshops",
+                  "fr": "Musique et ateliers de Noël",
+                  "it": "Musica e laboratori natalizi",
+                  "ru": "Рождественская музыка и мастер-классы",
+                  "uk": "Різдвяна музика та майстер-класи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Actuaciones musicales y sesiones de DJ frente a la biblioteca. Talleres infantiles en la sala de Turismo, en la planta baja de la biblioteca.",
+                  "en": "Live music and DJ sets outside the library. Children's workshops in the Tourism Room on the ground floor of the library.",
+                  "de": "Musikauftritte und DJ-Sets vor der Bibliothek. Kinderworkshops im Tourismusraum im Erdgeschoss der Bibliothek.",
+                  "fr": "Animations musicales et DJ devant la bibliothèque. Ateliers pour enfants dans la salle du tourisme au rez-de-chaussée de la bibliothèque.",
+                  "it": "Musica dal vivo e DJ davanti alla biblioteca. Laboratori per bambini nella sala Turismo al piano terra della biblioteca.",
+                  "ru": "Музыкальные выступления и диджеи перед библиотекой. Детские мастер-классы в помещении туристического отдела на нижнем этаже библиотеки.",
+                  "uk": "Музичні виступи та діджеї перед бібліотекою. Дитячі майстер-класи в приміщенні туристичного відділу на першому поверсі бібліотеки."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Domingo, 6 de diciembre",
+                  "en": "Sunday, 6 December",
+                  "de": "Sonntag, 6. Dezember",
+                  "fr": "Dimanche 6 décembre",
+                  "it": "Domenica 6 dicembre",
+                  "ru": "Воскресенье, 6 декабря",
+                  "uk": "Неділя, 6 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "13:00 Vermut navideño con DJ Nacho Lascasas\n17:00 Talleres infantiles en la sala de Turismo de la biblioteca\n22:00 DJ Adrián Alonso",
+                  "en": "13:00 Christmas aperitif with DJ Nacho Lascasas\n17:00 Children's workshops in the library's Tourism Room\n22:00 DJ Adrián Alonso",
+                  "de": "13:00 Weihnachtsaperitif mit DJ Nacho Lascasas\n17:00 Kinderworkshops im Tourismusraum der Bibliothek\n22:00 DJ Adrián Alonso",
+                  "fr": "13:00 Apéritif de Noël avec DJ Nacho Lascasas\n17:00 Ateliers pour enfants dans la salle du tourisme de la bibliothèque\n22:00 DJ Adrián Alonso",
+                  "it": "13:00 Aperitivo natalizio con DJ Nacho Lascasas\n17:00 Laboratori per bambini nella sala Turismo della biblioteca\n22:00 DJ Adrián Alonso",
+                  "ru": "13:00 Рождественский аперитив с DJ Nacho Lascasas\n17:00 Детские мастер-классы в туристическом отделе библиотеки\n22:00 DJ Adrián Alonso",
+                  "uk": "13:00 Різдвяний аперитив із DJ Nacho Lascasas\n17:00 Дитячі майстер-класи в туристичному відділі бібліотеки\n22:00 DJ Adrián Alonso"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_04",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-07",
+          "to": "2026-12-07"
+        },
+        "updateBadge": {
+          "key": "Biblioteca_scheduled_04_1"
+        },
+        "override": {
+          "icon": "media/icons/Cristmas.png",
+          "card": {
+            "image": "media/cards/Bibl_Cr_card.jpg",
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Música y talleres navideños",
+                  "en": "Christmas Music and Workshops",
+                  "de": "Weihnachtsmusik und Workshops",
+                  "fr": "Musique et ateliers de Noël",
+                  "it": "Musica e laboratori natalizi",
+                  "ru": "Рождественская музыка и мастер-классы",
+                  "uk": "Різдвяна музика та майстер-класи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Actuaciones musicales y sesiones de DJ frente a la biblioteca. Talleres infantiles en la sala de Turismo, en la planta baja de la biblioteca.",
+                  "en": "Live music and DJ sets outside the library. Children's workshops in the Tourism Room on the ground floor of the library.",
+                  "de": "Musikauftritte und DJ-Sets vor der Bibliothek. Kinderworkshops im Tourismusraum im Erdgeschoss der Bibliothek.",
+                  "fr": "Animations musicales et DJ devant la bibliothèque. Ateliers pour enfants dans la salle du tourisme au rez-de-chaussée de la bibliothèque.",
+                  "it": "Musica dal vivo e DJ davanti alla biblioteca. Laboratori per bambini nella sala Turismo al piano terra della biblioteca.",
+                  "ru": "Музыкальные выступления и диджеи перед библиотекой. Детские мастер-классы в помещении туристического отдела на нижнем этаже библиотеки.",
+                  "uk": "Музичні виступи та діджеї перед бібліотекою. Дитячі майстер-класи в приміщенні туристичного відділу на першому поверсі бібліотеки."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Lunes, 7 de diciembre",
+                  "en": "Monday, 7 December",
+                  "de": "Montag, 7. Dezember",
+                  "fr": "Lundi 7 décembre",
+                  "it": "Lunedì 7 dicembre",
+                  "ru": "Понедельник, 7 декабря",
+                  "uk": "Понеділок, 7 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "13:00 Vermut flamenco con «Al Lío»\n17:00 Talleres infantiles en la sala de Turismo de la biblioteca\n20:30 Tardeo con DJ Nacho Lascasas\n22:00 Pop de los años 80 y 90 con DJ David Serrano",
+                  "en": "13:00 Flamenco aperitif with Al Lío\n17:00 Children's workshops in the library's Tourism Room\n20:30 Party with DJ Nacho Lascasas\n22:00 80s and 90s pop with DJ David Serrano",
+                  "de": "13:00 Flamenco-Aperitif mit Al Lío\n17:00 Kinderworkshops im Tourismusraum der Bibliothek\n20:30 Party mit DJ Nacho Lascasas\n22:00 Popmusik der 80er und 90er mit DJ David Serrano",
+                  "fr": "13:00 Apéritif flamenco avec Al Lío\n17:00 Ateliers pour enfants dans la salle du tourisme de la bibliothèque\n20:30 Ambiance festive avec DJ Nacho Lascasas\n22:00 Pop des années 80 et 90 avec DJ David Serrano",
+                  "it": "13:00 Aperitivo flamenco con Al Lío\n17:00 Laboratori per bambini nella sala Turismo della biblioteca\n20:30 Festa con DJ Nacho Lascasas\n22:00 Pop anni '80 e '90 con DJ David Serrano",
+                  "ru": "13:00 Аперитив с фламенко от Al Lío\n17:00 Детские мастер-классы в туристическом отделе библиотеки\n20:30 Музыкальная вечеринка с DJ Nacho Lascasas\n22:00 Поп-музыка 80–90-х с DJ David Serrano",
+                  "uk": "13:00 Аперитив із фламенко від Al Lío\n17:00 Дитячі майстер-класи в туристичному відділі бібліотеки\n20:30 Музична вечірка з DJ Nacho Lascasas\n22:00 Попмузика 80–90-х із DJ David Serrano"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_05",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-08",
+          "to": "2026-12-08"
+        },
+        "updateBadge": {
+          "key": "Biblioteca_scheduled_05_mx9a5nnv_7q",
+          "enabled": true
+        },
+        "override": {
+          "icon": "media/icons/Cristmas.png",
+          "card": {
+            "image": "media/cards/Bibl_Cr_card.jpg",
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Música y talleres navideños",
+                  "en": "Christmas Music and Workshops",
+                  "de": "Weihnachtsmusik und Workshops",
+                  "fr": "Musique et ateliers de Noël",
+                  "it": "Musica e laboratori natalizi",
+                  "ru": "Рождественская музыка и мастер-классы",
+                  "uk": "Різдвяна музика та майстер-класи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Actuaciones musicales y sesiones de DJ frente a la biblioteca. Talleres infantiles en la sala de Turismo, en la planta baja de la biblioteca.",
+                  "en": "Live music and DJ sets outside the library. Children's workshops in the Tourism Room on the ground floor of the library.",
+                  "de": "Musikauftritte und DJ-Sets vor der Bibliothek. Kinderworkshops im Tourismusraum im Erdgeschoss der Bibliothek.",
+                  "fr": "Animations musicales et DJ devant la bibliothèque. Ateliers pour enfants dans la salle du tourisme au rez-de-chaussée de la bibliothèque.",
+                  "it": "Musica dal vivo e DJ davanti alla biblioteca. Laboratori per bambini nella sala Turismo al piano terra della biblioteca.",
+                  "ru": "Музыкальные выступления и диджеи перед библиотекой. Детские мастер-классы в помещении туристического отдела на нижнем этаже библиотеки.",
+                  "uk": "Музичні виступи та діджеї перед бібліотекою. Дитячі майстер-класи в приміщенні туристичного відділу на першому поверсі бібліотеки."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Martes, 8 de diciembre",
+                  "en": "Tuesday, 8 December",
+                  "de": "Dienstag, 8. Dezember",
+                  "fr": "Mardi 8 décembre",
+                  "it": "Martedì 8 dicembre",
+                  "ru": "Вторник, 8 декабря",
+                  "uk": "Вівторок, 8 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "12:30 Actuación de Escola de Danses Orpesa\n13:30 Vermut de despedida con DJ Adrián Alonso",
+                  "en": "12:30 Performance by Escola de Danses Orpesa\n13:30 Farewell aperitif with DJ Adrián Alonso",
+                  "de": "12:30 Auftritt der Tanzschule Escola de Danses Orpesa\n13:30 Abschiedsaperitif mit DJ Adrián Alonso",
+                  "fr": "12:30 Spectacle de l'école de danse Escola de Danses Orpesa\n13:30 Apéritif de clôture avec DJ Adrián Alonso",
+                  "it": "12:30 Esibizione della scuola di danza Escola de Danses Orpesa\n13:30 Aperitivo di chiusura con DJ Adrián Alonso",
+                  "ru": "12:30 Выступление школы танцев Escola de Danses Orpesa\n13:30 Прощальный аперитив с DJ Adrián Alonso",
+                  "uk": "12:30 Виступ школи танців Escola de Danses Orpesa\n13:30 Прощальний аперитив із DJ Adrián Alonso"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
   },
   {
     "id": "CampoDeFutbol",
