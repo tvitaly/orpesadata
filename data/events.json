@@ -576,5 +576,629 @@
         }
       }
     ]
+  },
+  {
+    "id": "event_003",
+    "coordinates": [
+      0.1355803,
+      40.0940368
+    ],
+    "updateBadge": {
+      "enabled": true,
+      "key": "event_003_default_mx9cqgnb_9u",
+      "anchor": [
+        0.95,
+        0.13
+      ]
+    },
+    "default": {
+      "icon": "media/icons/Cristmas.png",
+      "iconSize": 48,
+      "card": {
+        "style": "event",
+        "blocks": [
+          {
+            "type": "text",
+            "style": "S1",
+            "text": {
+              "es": "Magia, música y fotografías",
+              "en": "Magic, Music and Photos",
+              "de": "Magie, Musik und Fotos",
+              "fr": "Magie, musique et photos",
+              "it": "Magia, musica e fotografie",
+              "ru": "Фокусы, музыка и фотографии",
+              "uk": "Фокуси, музика та фотографії"
+            }
+          },
+          {
+            "type": "text",
+            "style": "S2",
+            "text": {
+              "es": "Zona de entretenimiento del Mercado Navideño en la calle Doctor Clará, con actividades familiares y espectáculos.",
+              "en": "Christmas Market entertainment area on Calle Doctor Clará, with family activities and shows.",
+              "de": "Unterhaltungsbereich des Weihnachtsmarktes in der Calle Doctor Clará mit Familienaktivitäten und Shows.",
+              "fr": "Espace d'animation du marché de Noël, rue Doctor Clará, avec des activités familiales et des spectacles.",
+              "it": "Area di intrattenimento del Mercatino di Natale in Calle Doctor Clará, con attività per famiglie e spettacoli.",
+              "ru": "Развлекательная зона рождественской ярмарки на улице Doctor Clará. Семейные мероприятия и представления.",
+              "uk": "Розважальна зона різдвяного ярмарку на вулиці Doctor Clará. Сімейні заходи та вистави."
+            }
+          },
+          {
+            "type": "text",
+            "style": "S2"
+          },
+          {
+            "type": "text",
+            "style": "S3"
+          }
+        ],
+        "image": "media/cards/Crist01_card.jpg"
+      }
+    },
+    "scheduled": [
+      {
+        "id": "scheduled_01",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-06",
+          "to": "2026-12-06"
+        },
+        "updateBadge": {
+          "key": "event_003_scheduled_01_mx9dc6i7_a8"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Magia, música y fotografías",
+                  "en": "Magic, Music and Photos",
+                  "de": "Magie, Musik und Fotos",
+                  "fr": "Magie, musique et photos",
+                  "it": "Magia, musica e fotografie",
+                  "ru": "Фокусы, музыка и фотографии",
+                  "uk": "Фокуси, музика та фотографії"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Zona de entretenimiento del Mercado Navideño en la calle Doctor Clará, con actividades familiares y espectáculos.",
+                  "en": "Christmas Market entertainment area on Calle Doctor Clará, with family activities and shows.",
+                  "de": "Unterhaltungsbereich des Weihnachtsmarktes in der Calle Doctor Clará mit Familienaktivitäten und Shows.",
+                  "fr": "Espace d'animation du marché de Noël, rue Doctor Clará, avec des activités familiales et des spectacles.",
+                  "it": "Area di intrattenimento del Mercatino di Natale in Calle Doctor Clará, con attività per famiglie e spettacoli.",
+                  "ru": "Развлекательная зона рождественской ярмарки на улице Doctor Clará. Семейные мероприятия и представления.",
+                  "uk": "Розважальна зона різдвяного ярмарку на вулиці Doctor Clará. Сімейні заходи та вистави."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Domingo, 6 de diciembre",
+                  "en": "Sunday, 6 December",
+                  "de": "Sonntag, 6. Dezember",
+                  "fr": "Dimanche 6 décembre",
+                  "it": "Domenica 6 dicembre",
+                  "ru": "Воскресенье, 6 декабря",
+                  "uk": "Неділя, 6 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "11:00 Actuación del mago Emilio Ponce\n12:00 Música Disney con DJ David Serrano\n12:00 Furgoneta tematizada: fotografías instantáneas gratuitas\n17:00 Furgoneta tematizada: fotografías instantáneas gratuitas\n18:30 Karaoke",
+                  "en": "11:00 Magic show by Emilio Ponce\n12:00 Disney music with DJ David Serrano\n12:00 Themed photo van: free instant photos\n17:00 Themed photo van: free instant photos\n18:30 Karaoke",
+                  "de": "11:00 Zaubershow mit Emilio Ponce\n12:00 Disney-Musik mit DJ David Serrano\n12:00 Thematischer Fotobus: kostenlose Sofortfotos\n17:00 Thematischer Fotobus: kostenlose Sofortfotos\n18:30 Karaoke",
+                  "fr": "11:00 Spectacle du magicien Emilio Ponce\n12:00 Musique Disney avec DJ David Serrano\n12:00 Camionnette à thème : photos instantanées gratuites\n17:00 Camionnette à thème : photos instantanées gratuites\n18:30 Karaoké",
+                  "it": "11:00 Spettacolo del mago Emilio Ponce\n12:00 Musica Disney con DJ David Serrano\n12:00 Furgoncino a tema: fotografie istantanee gratuite\n17:00 Furgoncino a tema: fotografie istantanee gratuite\n18:30 Karaoke",
+                  "ru": "11:00 Выступление фокусника Emilio Ponce\n12:00 Музыка Disney с DJ David Serrano\n12:00 Тематический фотофургон: бесплатные моментальные фотографии\n17:00 Тематический фотофургон: бесплатные моментальные фотографии\n18:30 Караоке",
+                  "uk": "11:00 Виступ фокусника Emilio Ponce\n12:00 Музика Disney із DJ David Serrano\n12:00 Тематичний фотофургон: безкоштовні миттєві фотографії\n17:00 Тематичний фотофургон: безкоштовні миттєві фотографії\n18:30 Караоке"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_02",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-07",
+          "to": "2026-12-07"
+        },
+        "updateBadge": {
+          "key": "event_003_scheduled_02_mx9dev2n_am"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Magia, música y fotografías",
+                  "en": "Magic, Music and Photos",
+                  "de": "Magie, Musik und Fotos",
+                  "fr": "Magie, musique et photos",
+                  "it": "Magia, musica e fotografie",
+                  "ru": "Фокусы, музыка и фотографии",
+                  "uk": "Фокуси, музика та фотографії"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Zona de entretenimiento del Mercado Navideño en la calle Doctor Clará, con actividades familiares y espectáculos.",
+                  "en": "Christmas Market entertainment area on Calle Doctor Clará, with family activities and shows.",
+                  "de": "Unterhaltungsbereich des Weihnachtsmarktes in der Calle Doctor Clará mit Familienaktivitäten und Shows.",
+                  "fr": "Espace d'animation du marché de Noël, rue Doctor Clará, avec des activités familiales et des spectacles.",
+                  "it": "Area di intrattenimento del Mercatino di Natale in Calle Doctor Clará, con attività per famiglie e spettacoli.",
+                  "ru": "Развлекательная зона рождественской ярмарки на улице Doctor Clará. Семейные мероприятия и представления.",
+                  "uk": "Розважальна зона різдвяного ярмарку на вулиці Doctor Clará. Сімейні заходи та вистави."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Lunes, 7 de diciembre",
+                  "en": "Monday, 7 December",
+                  "de": "Montag, 7. Dezember",
+                  "fr": "Lundi 7 décembre",
+                  "it": "Lunedì 7 dicembre",
+                  "ru": "Понедельник, 7 декабря",
+                  "uk": "Понеділок, 7 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "11:00 Actuación del mago Emilio Ponce\n12:30 Actuación musical\n18:00 Karaoke",
+                  "en": "11:00 Magic show by Emilio Ponce\n12:30 Musical performance\n18:00 Karaoke",
+                  "de": "11:00 Zaubershow mit Emilio Ponce\n12:30 Musikauftritt\n18:00 Karaoke",
+                  "fr": "11:00 Spectacle du magicien Emilio Ponce\n12:30 Spectacle musical\n18:00 Karaoké",
+                  "it": "11:00 Spettacolo del mago Emilio Ponce\n12:30 Esibizione musicale\n18:00 Karaoke",
+                  "ru": "11:00 Выступление фокусника Emilio Ponce\n12:30 Музыкальное выступление\n18:00 Караоке",
+                  "uk": "11:00 Виступ фокусника Emilio Ponce\n12:30 Музичний виступ\n18:00 Караоке"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_03",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-08",
+          "to": "2026-12-08"
+        },
+        "updateBadge": {
+          "key": "event_003_scheduled_03_mx9dheb7_b0"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Magia, música y fotografías",
+                  "en": "Magic, Music and Photos",
+                  "de": "Magie, Musik und Fotos",
+                  "fr": "Magie, musique et photos",
+                  "it": "Magia, musica e fotografie",
+                  "ru": "Фокусы, музыка и фотографии",
+                  "uk": "Фокуси, музика та фотографії"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Zona de entretenimiento del Mercado Navideño en la calle Doctor Clará, con actividades familiares y espectáculos.",
+                  "en": "Christmas Market entertainment area on Calle Doctor Clará, with family activities and shows.",
+                  "de": "Unterhaltungsbereich des Weihnachtsmarktes in der Calle Doctor Clará mit Familienaktivitäten und Shows.",
+                  "fr": "Espace d'animation du marché de Noël, rue Doctor Clará, avec des activités familiales et des spectacles.",
+                  "it": "Area di intrattenimento del Mercatino di Natale in Calle Doctor Clará, con attività per famiglie e spettacoli.",
+                  "ru": "Развлекательная зона рождественской ярмарки на улице Doctor Clará. Семейные мероприятия и представления.",
+                  "uk": "Розважальна зона різдвяного ярмарку на вулиці Doctor Clará. Сімейні заходи та вистави."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Martes, 8 de diciembre",
+                  "en": "Tuesday, 8 December",
+                  "de": "Dienstag, 8. Dezember",
+                  "fr": "Mardi 8 décembre",
+                  "it": "Martedì 8 dicembre",
+                  "ru": "Вторник, 8 декабря",
+                  "uk": "Вівторок, 8 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "12:00 Furgoneta tematizada: fotografías instantáneas gratuitas\n17:00 Furgoneta tematizada: fotografías instantáneas gratuitas",
+                  "en": "12:00 Themed photo van: free instant photos\n17:00 Themed photo van: free instant photos",
+                  "de": "12:00 Thematischer Fotobus: kostenlose Sofortfotos\n17:00 Thematischer Fotobus: kostenlose Sofortfotos",
+                  "fr": "12:00 Camionnette à thème : photos instantanées gratuites\n17:00 Camionnette à thème : photos instantanées gratuites",
+                  "it": "12:00 Furgoncino a tema: fotografie istantanee gratuite\n17:00 Furgoncino a tema: fotografie istantanee gratuite",
+                  "ru": "12:00 Тематический фотофургон: бесплатные моментальные фотографии\n17:00 Тематический фотофургон: бесплатные моментальные фотографии",
+                  "uk": "12:00 Тематичний фотофургон: безкоштовні миттєві фотографії\n17:00 Тематичний фотофургон: безкоштовні миттєві фотографії"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "active": true,
+    "visible": true,
+    "availability": {
+      "from": "2026-12-04",
+      "to": "2026-12-08"
+    }
+  },
+  {
+    "id": "event_004",
+    "coordinates": [
+      0.1345611,
+      40.0939137
+    ],
+    "updateBadge": {
+      "enabled": true,
+      "key": "event_004_default_mx9docec_bm",
+      "anchor": [
+        0.96,
+        0.13
+      ]
+    },
+    "default": {
+      "icon": "media/icons/Cristmas.png",
+      "iconSize": 48,
+      "card": {
+        "style": "event",
+        "blocks": [
+          {
+            "type": "text",
+            "style": "S1",
+            "text": {
+              "es": "XX Mercado Navideño",
+              "en": "20th Christmas Market",
+              "de": "20. Weihnachtsmarkt",
+              "fr": "20e Marché de Noël",
+              "it": "20° Mercatino di Natale",
+              "ru": "XX Рождественская ярмарка",
+              "uk": "XX Різдвяний ярмарок"
+            }
+          },
+          {
+            "type": "text",
+            "style": "S2",
+            "text": {
+              "es": "Del 4 al 8 de diciembre. Artesanía, decoración navideña, gastronomía, productos locales y espectáculos itinerantes por el recinto del mercado.",
+              "en": "4–8 December. Handicrafts, Christmas decorations, food, local products and roaming performances throughout the market area.",
+              "de": "Vom 4. bis 8. Dezember. Kunsthandwerk, Weihnachtsdekoration, kulinarische Spezialitäten, lokale Produkte und mobile Aufführungen auf dem Marktgelände.",
+              "fr": "Du 4 au 8 décembre. Artisanat, décorations de Noël, gastronomie, produits locaux et spectacles itinérants dans le marché.",
+              "it": "Dal 4 all'8 dicembre. Artigianato, decorazioni natalizie, gastronomia, prodotti locali e spettacoli itineranti nell'area del mercatino.",
+              "ru": "С 4 по 8 декабря. Ремесленные изделия, рождественские украшения, гастрономия, местные продукты и передвижные представления на территории ярмарки.",
+              "uk": "З 4 до 8 грудня. Ремісничі вироби, різдвяні прикраси, гастрономія, місцеві продукти та пересувні вистави на території ярмарку."
+            }
+          },
+          {
+            "type": "text",
+            "style": "S2"
+          },
+          {
+            "type": "text",
+            "style": "S3"
+          }
+        ],
+        "image": "media/cards/Crist02_card.jpg"
+      }
+    },
+    "scheduled": [
+      {
+        "id": "scheduled_01",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-04",
+          "to": "2026-12-04"
+        },
+        "updateBadge": {
+          "key": "event_004_scheduled_01_mx9dr2e4_c0"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "XX Mercado Navideño",
+                  "en": "20th Christmas Market",
+                  "de": "20. Weihnachtsmarkt",
+                  "fr": "20e Marché de Noël",
+                  "it": "20° Mercatino di Natale",
+                  "ru": "XX Рождественская ярмарка",
+                  "uk": "XX Різдвяний ярмарок"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Del 4 al 8 de diciembre. Artesanía, decoración navideña, gastronomía, productos locales y espectáculos itinerantes por el recinto del mercado.",
+                  "en": "4–8 December. Handicrafts, Christmas decorations, food, local products and roaming performances throughout the market area.",
+                  "de": "Vom 4. bis 8. Dezember. Kunsthandwerk, Weihnachtsdekoration, kulinarische Spezialitäten, lokale Produkte und mobile Aufführungen auf dem Marktgelände.",
+                  "fr": "Du 4 au 8 décembre. Artisanat, décorations de Noël, gastronomie, produits locaux et spectacles itinérants dans le marché.",
+                  "it": "Dal 4 all'8 dicembre. Artigianato, decorazioni natalizie, gastronomia, prodotti locali e spettacoli itineranti nell'area del mercatino.",
+                  "ru": "С 4 по 8 декабря. Ремесленные изделия, рождественские украшения, гастрономия, местные продукты и передвижные представления на территории ярмарки.",
+                  "uk": "З 4 до 8 грудня. Ремісничі вироби, різдвяні прикраси, гастрономія, місцеві продукти та пересувні вистави на території ярмарку."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Viernes, 4 de diciembre",
+                  "en": "Friday, 4 December",
+                  "de": "Freitag, 4. Dezember",
+                  "fr": "Vendredi 4 décembre",
+                  "it": "Venerdì 4 dicembre",
+                  "ru": "Пятница, 4 декабря",
+                  "uk": "П’ятниця, 4 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "11:00 Apertura del Mercado Navideño\n17:00 Inauguración oficial con autoridades (itinerante)",
+                  "en": "11:00 Christmas Market opening\n17:00 Official opening with local authorities (roaming event)",
+                  "de": "11:00 Eröffnung des Weihnachtsmarktes\n17:00 Offizielle Eröffnung mit Behördenvertretern (mobiles Programm)",
+                  "fr": "11:00 Ouverture du marché de Noël\n17:00 Inauguration officielle avec les autorités (itinérante)",
+                  "it": "11:00 Apertura del Mercatino di Natale\n17:00 Inaugurazione ufficiale con le autorità (itinerante)",
+                  "ru": "11:00 Открытие рождественской ярмарки\n17:00 Официальное открытие с представителями администрации (передвижное мероприятие)",
+                  "uk": "11:00 Відкриття різдвяного ярмарку\n17:00 Офіційне відкриття за участю представників адміністрації (пересувний захід)"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_02",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-05",
+          "to": "2026-12-05"
+        },
+        "updateBadge": {
+          "key": "event_004_scheduled_02_mx9du6ru_ce"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "XX Mercado Navideño",
+                  "en": "20th Christmas Market",
+                  "de": "20. Weihnachtsmarkt",
+                  "fr": "20e Marché de Noël",
+                  "it": "20° Mercatino di Natale",
+                  "ru": "XX Рождественская ярмарка",
+                  "uk": "XX Різдвяний ярмарок"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Del 4 al 8 de diciembre. Artesanía, decoración navideña, gastronomía, productos locales y espectáculos itinerantes por el recinto del mercado.",
+                  "en": "4–8 December. Handicrafts, Christmas decorations, food, local products and roaming performances throughout the market area.",
+                  "de": "Vom 4. bis 8. Dezember. Kunsthandwerk, Weihnachtsdekoration, kulinarische Spezialitäten, lokale Produkte und mobile Aufführungen auf dem Marktgelände.",
+                  "fr": "Du 4 au 8 décembre. Artisanat, décorations de Noël, gastronomie, produits locaux et spectacles itinérants dans le marché.",
+                  "it": "Dal 4 all'8 dicembre. Artigianato, decorazioni natalizie, gastronomia, prodotti locali e spettacoli itineranti nell'area del mercatino.",
+                  "ru": "С 4 по 8 декабря. Ремесленные изделия, рождественские украшения, гастрономия, местные продукты и передвижные представления на территории ярмарки.",
+                  "uk": "З 4 до 8 грудня. Ремісничі вироби, різдвяні прикраси, гастрономія, місцеві продукти та пересувні вистави на території ярмарку."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Sábado, 5 de diciembre",
+                  "en": "Saturday, 5 December",
+                  "de": "Samstag, 5. Dezember",
+                  "fr": "Samedi 5 décembre",
+                  "it": "Sabato 5 dicembre",
+                  "ru": "Суббота, 5 декабря",
+                  "uk": "Субота, 5 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "20:00 Pasacalles L’Embolic (itinerante)",
+                  "en": "20:00 L’Embolic street parade (roaming)",
+                  "de": "20:00 Straßenumzug L’Embolic",
+                  "fr": "20:00 Défilé de rue L’Embolic (itinérant)",
+                  "it": "20:00 Parata itinerante L’Embolic",
+                  "ru": "20:00 Уличное шествие L’Embolic (передвижное)",
+                  "uk": "20:00 Вулична хода L’Embolic (пересувна)"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_03",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-06",
+          "to": "2026-12-06"
+        },
+        "updateBadge": {
+          "key": "event_004_scheduled_03_mx9dwltn_cs"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "XX Mercado Navideño",
+                  "en": "20th Christmas Market",
+                  "de": "20. Weihnachtsmarkt",
+                  "fr": "20e Marché de Noël",
+                  "it": "20° Mercatino di Natale",
+                  "ru": "XX Рождественская ярмарка",
+                  "uk": "XX Різдвяний ярмарок"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Del 4 al 8 de diciembre. Artesanía, decoración navideña, gastronomía, productos locales y espectáculos itinerantes por el recinto del mercado.",
+                  "en": "4–8 December. Handicrafts, Christmas decorations, food, local products and roaming performances throughout the market area.",
+                  "de": "Vom 4. bis 8. Dezember. Kunsthandwerk, Weihnachtsdekoration, kulinarische Spezialitäten, lokale Produkte und mobile Aufführungen auf dem Marktgelände.",
+                  "fr": "Du 4 au 8 décembre. Artisanat, décorations de Noël, gastronomie, produits locaux et spectacles itinérants dans le marché.",
+                  "it": "Dal 4 all'8 dicembre. Artigianato, decorazioni natalizie, gastronomia, prodotti locali e spettacoli itineranti nell'area del mercatino.",
+                  "ru": "С 4 по 8 декабря. Ремесленные изделия, рождественские украшения, гастрономия, местные продукты и передвижные представления на территории ярмарки.",
+                  "uk": "З 4 до 8 грудня. Ремісничі вироби, різдвяні прикраси, гастрономія, місцеві продукти та пересувні вистави на території ярмарку."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Domingo, 6 de diciembre",
+                  "en": "Sunday, 6 December",
+                  "de": "Sonntag, 6. Dezember",
+                  "fr": "Dimanche 6 décembre",
+                  "it": "Domenica 6 dicembre",
+                  "ru": "Воскресенье, 6 декабря",
+                  "uk": "Неділя, 6 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "12:30 Pasacalles L’Embolic (itinerante)\n17:00 «Tropieza con la magia», espectáculo itinerante del mago Emilio Ponce",
+                  "en": "12:30 L’Embolic street parade (roaming)\n17:00 “Encounter Magic”, roaming magic show by Emilio Ponce",
+                  "de": "12:30 Straßenumzug L’Embolic\n17:00 „Begegnung mit der Magie“, mobile Zaubershow mit Emilio Ponce",
+                  "fr": "12:30 Défilé de rue L’Embolic (itinérant)\n17:00 « À la rencontre de la magie », spectacle itinérant d'Emilio Ponce",
+                  "it": "12:30 Parata itinerante L’Embolic\n17:00 «Incontra la magia», spettacolo itinerante del mago Emilio Ponce",
+                  "ru": "12:30 Уличное шествие L’Embolic (передвижное)\n17:00 «Встреча с волшебством» — передвижное шоу фокусника Emilio Ponce",
+                  "uk": "12:30 Вулична хода L’Embolic (пересувна)\n17:00 «Зустріч із магією» — пересувне шоу фокусника Emilio Ponce"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_04",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-08",
+          "to": "2026-12-08"
+        },
+        "updateBadge": {
+          "key": "event_004_scheduled_04_mx9dzfl8_d6"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "XX Mercado Navideño",
+                  "en": "20th Christmas Market",
+                  "de": "20. Weihnachtsmarkt",
+                  "fr": "20e Marché de Noël",
+                  "it": "20° Mercatino di Natale",
+                  "ru": "XX Рождественская ярмарка",
+                  "uk": "XX Різдвяний ярмарок"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Del 4 al 8 de diciembre. Artesanía, decoración navideña, gastronomía, productos locales y espectáculos itinerantes por el recinto del mercado.",
+                  "en": "4–8 December. Handicrafts, Christmas decorations, food, local products and roaming performances throughout the market area.",
+                  "de": "Vom 4. bis 8. Dezember. Kunsthandwerk, Weihnachtsdekoration, kulinarische Spezialitäten, lokale Produkte und mobile Aufführungen auf dem Marktgelände.",
+                  "fr": "Du 4 au 8 décembre. Artisanat, décorations de Noël, gastronomie, produits locaux et spectacles itinérants dans le marché.",
+                  "it": "Dal 4 all'8 dicembre. Artigianato, decorazioni natalizie, gastronomia, prodotti locali e spettacoli itineranti nell'area del mercatino.",
+                  "ru": "С 4 по 8 декабря. Ремесленные изделия, рождественские украшения, гастрономия, местные продукты и передвижные представления на территории ярмарки.",
+                  "uk": "З 4 до 8 грудня. Ремісничі вироби, різдвяні прикраси, гастрономія, місцеві продукти та пересувні вистави на території ярмарку."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Martes, 8 de diciembre",
+                  "en": "Tuesday, 8 December",
+                  "de": "Dienstag, 8. Dezember",
+                  "fr": "Mardi 8 décembre",
+                  "it": "Martedì 8 dicembre",
+                  "ru": "Вторник, 8 декабря",
+                  "uk": "Вівторок, 8 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "11:00 Taller de pintacaras (ubicación no especificada)\n11:30 Pasacalles L’Embolic (itinerante)\n12:00 «Tropieza con la magia», espectáculo itinerante del mago Emilio Ponce",
+                  "en": "11:00 Face-painting workshop (location not specified)\n11:30 L’Embolic street parade (roaming)\n12:00 “Encounter Magic”, roaming magic show by Emilio Ponce",
+                  "de": "11:00 Kinderschminken (Ort nicht angegeben)\n11:30 Straßenumzug L’Embolic\n12:00 „Begegnung mit der Magie“, mobile Zaubershow mit Emilio Ponce",
+                  "fr": "11:00 Atelier de maquillage pour enfants (lieu non précisé)\n11:30 Défilé de rue L’Embolic (itinérant)\n12:00 « À la rencontre de la magie », spectacle itinérant d'Emilio Ponce",
+                  "it": "11:00 Laboratorio di truccabimbi (luogo non specificato)\n11:30 Parata itinerante L’Embolic\n12:00 «Incontra la magia», spettacolo itinerante del mago Emilio Ponce",
+                  "ru": "11:00 Детский аквагрим (место не указано)\n11:30 Уличное шествие L’Embolic (передвижное)\n12:00 «Встреча с волшебством» — передвижное шоу фокусника Emilio Ponce",
+                  "uk": "11:00 Дитячий аквагрим (місце не вказано)\n11:30 Вулична хода L’Embolic (пересувна)\n12:00 «Зустріч із магією» — пересувне шоу фокусника Emilio Ponce"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "active": true,
+    "visible": true,
+    "availability": {
+      "from": "2026-12-04",
+      "to": "2026-12-08"
+    }
   }
 ]
