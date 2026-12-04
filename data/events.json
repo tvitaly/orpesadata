@@ -2,137 +2,139 @@
   {
     "id": "event_001",
     "coordinates": [
-      0.1358217,
-      40.0932406
+      0.1359344,
+      40.0932252
     ],
     "updateBadge": {
       "enabled": true,
-      "key": "event_001_default_mvwn78ig_3o",
+      "key": "event_001_default_mx97qp78_18",
       "anchor": [
         0.89,
         0.21
       ]
     },
     "default": {
-      "icon": "media/icons/Tikva.png",
+      "icon": "media/icons/Cristmas.png",
       "iconSize": 48,
       "card": {
         "style": "event",
         "blocks": [
           {
             "type": "text",
-            "style": "S2",
+            "style": "S1",
             "text": {
-              "es": "Actividades infantiles:",
-              "en": "Children's activities:",
-              "de": "Kinderaktivitäten:",
-              "fr": "Activités pour enfants :",
-              "it": "Attività per bambini:",
-              "ru": "Детские мероприятия:",
-              "uk": "Дитячі заходи:"
-            }
-          },
-          {
-            "type": "text",
-            "style": "S3",
-            "text": {
-              "es": "1 de noviembre, 11:00",
-              "en": "1 November, 11:00",
-              "de": "1. November, 11:00",
-              "fr": "1er novembre, 11:00",
-              "it": "1 novembre, 11:00",
-              "ru": "1 ноября, 11:00",
-              "uk": "1 листопада, 11:00"
+              "es": "Mercado Navideño · Plaza Mayor",
+              "en": "Christmas Market · Main Stage",
+              "de": "Weihnachtsmarkt · Hauptbühne",
+              "fr": "Marché de Noël · Scène principale",
+              "it": "Mercatino di Natale · Palco principale",
+              "ru": "Рождественская ярмарка · Главная сцена",
+              "uk": "Різдвяний ярмарок · Головна сцена"
             }
           },
           {
             "type": "text",
             "style": "S2",
             "text": {
-              "es": "II Cabalgata «Vespra de Tots Sants»:",
-              "en": "2nd «Vespra de Tots Sants» Parade:",
-              "de": "2. Festumzug «Vespra de Tots Sants»:",
-              "fr": "2e défilé «Vespra de Tots Sants» :",
-              "it": "2ª sfilata «Vespra de Tots Sants»:",
-              "ru": "II праздничное шествие «Канун Дня всех святых»:",
-              "uk": "II святкова хода «Переддень Дня всіх святих»:"
-            }
-          },
-          {
-            "type": "text",
-            "style": "S3",
-            "text": {
-              "es": "1 de noviembre, 18:30",
-              "en": "1 November, 18:30",
-              "de": "1. November, 18:30",
-              "fr": "1er novembre, 18:30",
-              "it": "1 novembre, 18:30",
-              "ru": "1 ноября, 18:30",
-              "uk": "1 листопада, 18:30"
+              "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas"
             }
           },
           {
             "type": "text",
             "style": "S2",
             "text": {
-              "es": "Reparto del «Tarró de Gat»:",
-              "en": "Distribution of «Tarró de Gat»:",
-              "de": "Verteilung von «Tarró de Gat»:",
-              "fr": "Distribution du «Tarró de Gat» :",
-              "it": "Distribuzione del «Tarró de Gat»:",
-              "ru": "Раздача традиционного угощения «Tarró de Gat»:",
-              "uk": "Роздача традиційних ласощів «Tarró de Gat»:"
+              "es": "Viernes, 4 de diciembre"
             }
           },
           {
             "type": "text",
             "style": "S3",
             "text": {
-              "es": "1 de noviembre, 19:00",
-              "en": "1 November, 19:00",
-              "de": "1. November, 19:00",
-              "fr": "1er novembre, 19:00",
-              "it": "1 novembre, 19:00",
-              "ru": "1 ноября, 19:00",
-              "uk": "1 листопада, 19:00"
-            }
-          },
-          {
-            "type": "text",
-            "style": "S2",
-            "text": {
-              "es": "Animación infantil:",
-              "en": "Children's entertainment:",
-              "de": "Kinderunterhaltung:",
-              "fr": "Animations pour enfants :",
-              "it": "Animazione per bambini:",
-              "ru": "Детская развлекательная программа:",
-              "uk": "Дитяча розважальна програма:"
-            }
-          },
-          {
-            "type": "text",
-            "style": "S3",
-            "text": {
-              "es": "1 de noviembre, 19:30",
-              "en": "1 November, 19:30",
-              "de": "1. November, 19:30",
-              "fr": "1er novembre, 19:30",
-              "it": "1 novembre, 19:30",
-              "ru": "1 ноября, 19:30",
-              "uk": "1 листопада, 19:30"
+              "es": "12:00 Actuación de la Asociación Alma de Mariposa\n18:00 Espectáculo con encendido de luces navideñas\n19:00 Marlow y el secreto de la Navidad\n20:00 Canciones navideñas con Yamile Wilson"
             }
           }
         ],
-        "image": "media/cards/Tikva01_card.jpg"
+        "image": "media/cards/Mayor_Cr_card.jpg"
       }
     },
     "active": true,
     "visible": true,
     "availability": {
-      "from": "2026-10-27",
-      "to": "2026-11-01"
-    }
+      "from": "2026-12-04",
+      "to": "2026-12-08"
+    },
+    "scheduled": [
+      {
+        "id": "scheduled_01",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-04",
+          "to": "2026-12-04"
+        },
+        "updateBadge": {
+          "key": "event_001_scheduled_01_mx983oh3_2a"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Mercado Navideño · Plaza Mayor",
+                  "en": "Christmas Market · Main Stage",
+                  "de": "Weihnachtsmarkt · Hauptbühne",
+                  "fr": "Marché de Noël · Scène principale",
+                  "it": "Mercatino di Natale · Palco principale",
+                  "ru": "Рождественская ярмарка · Главная сцена",
+                  "uk": "Різдвяний ярмарок · Головна сцена"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
+                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
+                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
+                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
+                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
+                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
+                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Viernes, 4 de diciembre",
+                  "en": "Friday, 4 December",
+                  "de": "Freitag, 4. Dezember",
+                  "fr": "Vendredi 4 décembre",
+                  "it": "Venerdì 4 dicembre",
+                  "ru": "Пятница, 4 декабря",
+                  "uk": "П’ятниця, 4 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "12:00 Actuación de la Asociación Alma de Mariposa\n18:00 Espectáculo con encendido de luces navideñas\n19:00 Marlow y el secreto de la Navidad\n20:00 Canciones navideñas con Yamile Wilson",
+                  "en": "12:00 Performance by Alma de Mariposa Association\n18:00 Show and Christmas lights switch-on\n19:00 Marlow and the Secret of Christmas\n20:00 Christmas songs with Yamile Wilson",
+                  "de": "12:00 Auftritt des Vereins Alma de Mariposa\n18:00 Show mit Einschalten der Weihnachtsbeleuchtung\n19:00 Marlow und das Geheimnis von Weihnachten\n20:00 Weihnachtslieder mit Yamile Wilson",
+                  "fr": "12:00 Spectacle de l'association Alma de Mariposa\n18:00 Spectacle et illumination de Noël\n19:00 Marlow et le secret de Noël\n20:00 Chansons de Noël avec Yamile Wilson",
+                  "it": "12:00 Esibizione dell'associazione Alma de Mariposa\n18:00 Spettacolo con accensione delle luci natalizie\n19:00 Marlow e il segreto del Natale\n20:00 Canzoni natalizie con Yamile Wilson",
+                  "ru": "12:00 Выступление ассоциации Alma de Mariposa\n18:00 Шоу с включением рождественских огней\n19:00 Марлоу и тайна Рождества\n20:00 Рождественские песни с Yamile Wilson",
+                  "uk": "12:00 Виступ асоціації Alma de Mariposa\n18:00 Шоу із запалюванням різдвяних вогнів\n19:00 Марлоу та таємниця Різдва\n20:00 Різдвяні пісні з Yamile Wilson"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
   },
   {
     "id": "event_002",
