@@ -7,7 +7,7 @@
     ],
     "updateBadge": {
       "enabled": true,
-      "key": "event_001_default_mx97qp78_18",
+      "key": "event_001_default_mx98dozf_2n",
       "anchor": [
         0.89,
         0.21
@@ -36,7 +36,13 @@
             "type": "text",
             "style": "S2",
             "text": {
-              "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas"
+              "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
+              "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
+              "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
+              "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
+              "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
+              "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
+              "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
             }
           },
           {
@@ -133,6 +139,286 @@
             ]
           }
         }
+      },
+      {
+        "id": "scheduled_02",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-05",
+          "to": "2026-12-05"
+        },
+        "updateBadge": {
+          "key": "event_001_scheduled_02_mx98gzps_31"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Mercado Navideño · Plaza Mayor",
+                  "en": "Christmas Market · Main Stage",
+                  "de": "Weihnachtsmarkt · Hauptbühne",
+                  "fr": "Marché de Noël · Scène principale",
+                  "it": "Mercatino di Natale · Palco principale",
+                  "ru": "Рождественская ярмарка · Главная сцена",
+                  "uk": "Різдвяний ярмарок · Головна сцена"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
+                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
+                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
+                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
+                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
+                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
+                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Sábado, 5 de diciembre",
+                  "en": "Saturday, 5 December",
+                  "de": "Samstag, 5. Dezember",
+                  "fr": "Samedi 5 décembre",
+                  "it": "Sabato 5 dicembre",
+                  "ru": "Суббота, 5 декабря",
+                  "uk": "Субота, 5 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "12:00 Actuación de la Asociación Alma de Mariposa\n17:30 Actuación Rayo de Oropesa\n18:30 Musical infantil «La Bella y la Bestia»",
+                  "en": "12:00 Performance by Alma de Mariposa Association\n17:30 Rayo de Oropesa performance\n18:30 Children's musical “Beauty and the Beast”",
+                  "de": "12:00 Auftritt des Vereins Alma de Mariposa\n17:30 Auftritt von Rayo de Oropesa\n18:30 Kindermusical „Die Schöne und das Biest“",
+                  "fr": "12:00 Spectacle de l'association Alma de Mariposa\n17:30 Spectacle de Rayo de Oropesa\n18:30 Comédie musicale pour enfants « La Belle et la Bête »",
+                  "it": "12:00 Esibizione dell'associazione Alma de Mariposa\n17:30 Esibizione di Rayo de Oropesa\n18:30 Musical per bambini «La Bella e la Bestia»",
+                  "ru": "12:00 Выступление ассоциации Alma de Mariposa\n17:30 Выступление Rayo de Oropesa\n18:30 Детский мюзикл «Красавица и чудовище»",
+                  "uk": "12:00 Виступ асоціації Alma de Mariposa\n17:30 Виступ Rayo de Oropesa\n18:30 Дитячий мюзикл «Красуня і чудовисько»"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_03",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-06",
+          "to": "2026-12-06"
+        },
+        "updateBadge": {
+          "key": "event_001_scheduled_03_mx98ki0n_3f"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Mercado Navideño · Plaza Mayor",
+                  "en": "Christmas Market · Main Stage",
+                  "de": "Weihnachtsmarkt · Hauptbühne",
+                  "fr": "Marché de Noël · Scène principale",
+                  "it": "Mercatino di Natale · Palco principale",
+                  "ru": "Рождественская ярмарка · Главная сцена",
+                  "uk": "Різдвяний ярмарок · Головна сцена"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
+                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
+                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
+                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
+                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
+                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
+                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Domingo, 6 de diciembre",
+                  "en": "Sunday, 6 December",
+                  "de": "Sonntag, 6. Dezember",
+                  "fr": "Dimanche 6 décembre",
+                  "it": "Domenica 6 dicembre",
+                  "ru": "Воскресенье, 6 декабря",
+                  "uk": "Неділя, 6 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "18:00 Villancicos a cargo de la Diputación de Castellón\n19:00 Concierto de Juan Maqueda (pop español)\n21:30 Actuación de Christmas Band",
+                  "en": "18:00 Christmas carols presented by the Castellón Provincial Council\n19:00 Juan Maqueda concert (Spanish pop)\n21:30 Christmas Band performance",
+                  "de": "18:00 Weihnachtslieder der Provinzverwaltung Castellón\n19:00 Konzert von Juan Maqueda (spanischer Pop)\n21:30 Auftritt der Christmas Band",
+                  "fr": "18:00 Chants de Noël proposés par la Diputación de Castellón\n19:00 Concert de Juan Maqueda (pop espagnole)\n21:30 Spectacle de Christmas Band",
+                  "it": "18:00 Canti natalizi a cura della Diputación de Castellón\n19:00 Concerto di Juan Maqueda (pop spagnolo)\n21:30 Esibizione della Christmas Band",
+                  "ru": "18:00 Рождественские песни от администрации провинции Кастельон\n19:00 Концерт Juan Maqueda (испанская поп-музыка)\n21:30 Выступление Christmas Band",
+                  "uk": "18:00 Різдвяні пісні від адміністрації провінції Кастельйон\n19:00 Концерт Juan Maqueda (іспанська попмузика)\n21:30 Виступ Christmas Band"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_04",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-07",
+          "to": "2026-12-07"
+        },
+        "updateBadge": {
+          "key": "event_001_scheduled_04_mx98nrma_3t"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Mercado Navideño · Plaza Mayor",
+                  "en": "Christmas Market · Main Stage",
+                  "de": "Weihnachtsmarkt · Hauptbühne",
+                  "fr": "Marché de Noël · Scène principale",
+                  "it": "Mercatino di Natale · Palco principale",
+                  "ru": "Рождественская ярмарка · Главная сцена",
+                  "uk": "Різдвяний ярмарок · Головна сцена"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
+                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
+                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
+                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
+                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
+                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
+                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Lunes, 7 de diciembre",
+                  "en": "Monday, 7 December",
+                  "de": "Montag, 7. Dezember",
+                  "fr": "Lundi 7 décembre",
+                  "it": "Lunedì 7 dicembre",
+                  "ru": "Понедельник, 7 декабря",
+                  "uk": "Понеділок, 7 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "12:00 Masterclass de Oropesa Zumba\n18:00 Concierto Bosko Band\n20:00 Concierto Soundtrack",
+                  "en": "12:00 Oropesa Zumba masterclass\n18:00 Bosko Band concert\n20:00 Soundtrack concert",
+                  "de": "12:00 Zumba-Masterclass mit Oropesa Zumba\n18:00 Konzert der Bosko Band\n20:00 Konzert von Soundtrack",
+                  "fr": "12:00 Masterclass avec Oropesa Zumba\n18:00 Concert de Bosko Band\n20:00 Concert de Soundtrack",
+                  "it": "12:00 Masterclass di Oropesa Zumba\n18:00 Concerto dei Bosko Band\n20:00 Concerto dei Soundtrack",
+                  "ru": "12:00 Мастер-класс по зумбе от Oropesa Zumba\n18:00 Концерт Bosko Band\n20:00 Концерт Soundtrack",
+                  "uk": "12:00 Майстер-клас із зумби від Oropesa Zumba\n18:00 Концерт Bosko Band\n20:00 Концерт Soundtrack"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_05",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-08",
+          "to": "2026-12-08"
+        },
+        "updateBadge": {
+          "key": "event_001_scheduled_05_mx98ri2s_47"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Mercado Navideño · Plaza Mayor",
+                  "en": "Christmas Market · Main Stage",
+                  "de": "Weihnachtsmarkt · Hauptbühne",
+                  "fr": "Marché de Noël · Scène principale",
+                  "it": "Mercatino di Natale · Palco principale",
+                  "ru": "Рождественская ярмарка · Главная сцена",
+                  "uk": "Різдвяний ярмарок · Головна сцена"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
+                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
+                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
+                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
+                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
+                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
+                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Martes, 8 de diciembre",
+                  "en": "Tuesday, 8 December",
+                  "de": "Dienstag, 8. Dezember",
+                  "fr": "Mardi 8 décembre",
+                  "it": "Martedì 8 dicembre",
+                  "ru": "Вторник, 8 декабря",
+                  "uk": "Вівторок, 8 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "12:45 Zambomba navideña",
+                  "en": "12:45 Traditional Spanish Christmas music celebration (Zambomba)",
+                  "de": "12:45 Traditionelles spanisches Weihnachtsmusikfest (Zambomba)",
+                  "fr": "12:45 Fête musicale traditionnelle de Noël (Zambomba)",
+                  "it": "12:45 Festa musicale natalizia tradizionale spagnola (Zambomba)",
+                  "ru": "12:45 Zambomba — традиционное испанское рождественское музыкальное представление",
+                  "uk": "12:45 Zambomba — традиційне іспанське різдвяне музичне свято"
+                }
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -144,14 +430,14 @@
     ],
     "updateBadge": {
       "enabled": true,
-      "key": "event_002_default_mvquzr2v_55",
+      "key": "event_002_default_mx9azz95_8s",
       "anchor": [
         0.88,
         0.16
       ]
     },
     "default": {
-      "icon": "media/icons/Tikva.png",
+      "icon": "media/icons/Cristmas.png",
       "iconSize": 48,
       "card": {
         "style": "event",
@@ -160,50 +446,135 @@
             "type": "text",
             "style": "S1",
             "text": {
-              "es": "Fiesta de Halloween con la Discomóvil",
-              "en": "Halloween Party with Mobile Disco",
-              "de": "Halloween-Party mit mobiler Disco",
-              "fr": "Soirée Halloween avec discothèque mobile",
-              "it": "Festa di Halloween con discoteca mobile",
-              "ru": "Вечеринка в честь Хэллоуина с мобильной дискотекой",
-              "uk": "Вечірка на честь Геловіну з мобільною дискотекою"
+              "es": "Cena solidaria y discomóvil",
+              "en": "Charity Dinner and Disco",
+              "de": "Benefizabendessen und Disco",
+              "fr": "Dîner solidaire et soirée disco",
+              "it": "Cena di solidarietà e discoteca",
+              "ru": "Благотворительный ужин и дискотека",
+              "uk": "Благодійна вечеря та дискотека"
+            }
+          },
+          {
+            "type": "text",
+            "style": "S2",
+            "text": {
+              "es": "Noche del 5 al 6 de diciembre en el Recinto Multiusos. Colaboran la Concejalía de Fiestas y la Asociación Som Orpesa.",
+              "en": "Night of 5–6 December at Recinto Multiusos. Supported by the municipal Festivities Department and Som Orpesa Association.",
+              "de": "In der Nacht vom 5. auf den 6. Dezember im Recinto Multiusos. Mit Unterstützung der städtischen Festabteilung und des Vereins Som Orpesa.",
+              "fr": "Dans la nuit du 5 au 6 décembre au Recinto Multiusos. Avec le soutien du service municipal des fêtes et de l'association Som Orpesa.",
+              "it": "Nella notte tra il 5 e il 6 dicembre al Recinto Multiusos. Con la collaborazione dell'assessorato alle feste e dell'associazione Som Orpesa.",
+              "ru": "В ночь с 5 на 6 декабря в Recinto Multiusos. При поддержке муниципального отдела праздников и ассоциации Som Orpesa.",
+              "uk": "У ніч із 5 на 6 грудня в Recinto Multiusos. За підтримки муніципального відділу свят та асоціації Som Orpesa."
+            }
+          },
+          {
+            "type": "text",
+            "style": "S2",
+            "text": {
+              "es": "Sábado, 5 de diciembre",
+              "en": "Saturday, 5 December",
+              "de": "Samstag, 5. Dezember",
+              "fr": "Samedi 5 décembre",
+              "it": "Sabato 5 dicembre",
+              "ru": "Суббота, 5 декабря",
+              "uk": "Субота, 5 грудня"
             }
           },
           {
             "type": "text",
             "style": "S3",
             "text": {
-              "es": "Noche del 31 de octubre al 1 de noviembre, 00:00",
-              "en": "Night of 31 October to 1 November, 00:00",
-              "de": "In der Nacht vom 31. Oktober auf den 1. November, 00:00 Uhr",
-              "fr": "Dans la nuit du 31 octobre au 1er novembre, à 00:00",
-              "it": "Nella notte tra il 31 ottobre e il 1° novembre, alle 00:00",
-              "ru": "В ночь с 31 октября на 1 ноября, в 00:00",
-              "uk": "У ніч із 31 жовтня на 1 листопада, о 00:00"
-            }
-          },
-          {
-            "type": "text",
-            "style": "S3",
-            "text": {
-              "es": "¡Ven disfrazado!",
-              "en": "Come in costume!",
-              "de": "Komm verkleidet!",
-              "fr": "Venez déguisés !",
-              "it": "Vieni in maschera!",
-              "ru": "Приходите в костюмах!",
-              "uk": "Приходьте в костюмах!"
+              "es": "22:00 Cena solidaria\n00:30 Discomóvil (madrugada del 6 de diciembre)",
+              "en": "22:00 Charity dinner\n00:30 Disco party (early hours of 6 December)",
+              "de": "22:00 Benefizabendessen\n00:30 Discoparty (Nacht zum 6. Dezember)",
+              "fr": "22:00 Dîner solidaire\n00:30 Soirée disco (dans la nuit du 5 au 6 décembre)",
+              "it": "22:00 Cena di solidarietà\n00:30 Discoteca (notte tra il 5 e il 6 dicembre)",
+              "ru": "22:00 Благотворительный ужин\n00:30 Ночная дискотека (уже 6 декабря)",
+              "uk": "22:00 Благодійна вечеря\n00:30 Нічна дискотека (вже 6 грудня)"
             }
           }
         ],
-        "image": "media/cards/Tikva02_card.jpg"
+        "image": "media/cards/Disko_Crist_card.jpg"
       }
     },
     "active": true,
     "visible": true,
     "availability": {
-      "from": "2026-10-27",
-      "to": "2026-10-31"
-    }
+      "from": "2026-12-04",
+      "to": "2026-12-06"
+    },
+    "scheduled": [
+      {
+        "id": "scheduled_01",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-06",
+          "to": "2026-12-06"
+        },
+        "updateBadge": {
+          "key": "event_002_scheduled_01_mx9b3y3h_97"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Cena solidaria y discomóvil",
+                  "en": "Charity Dinner and Disco",
+                  "de": "Benefizabendessen und Disco",
+                  "fr": "Dîner solidaire et soirée disco",
+                  "it": "Cena di solidarietà e discoteca",
+                  "ru": "Благотворительный ужин и дискотека",
+                  "uk": "Благодійна вечеря та дискотека"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Noche del 5 al 6 de diciembre en el Recinto Multiusos. Colaboran la Concejalía de Fiestas y la Asociación Som Orpesa.",
+                  "en": "Night of 5–6 December at Recinto Multiusos. Supported by the municipal Festivities Department and Som Orpesa Association.",
+                  "de": "In der Nacht vom 5. auf den 6. Dezember im Recinto Multiusos. Mit Unterstützung der städtischen Festabteilung und des Vereins Som Orpesa.",
+                  "fr": "Dans la nuit du 5 au 6 décembre au Recinto Multiusos. Avec le soutien du service municipal des fêtes et de l'association Som Orpesa.",
+                  "it": "Nella notte tra il 5 e il 6 dicembre al Recinto Multiusos. Con la collaborazione dell'assessorato alle feste e dell'associazione Som Orpesa.",
+                  "ru": "В ночь с 5 на 6 декабря в Recinto Multiusos. При поддержке муниципального отдела праздников и ассоциации Som Orpesa.",
+                  "uk": "У ніч із 5 на 6 грудня в Recinto Multiusos. За підтримки муніципального відділу свят та асоціації Som Orpesa."
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Domingo, 6 de diciembre",
+                  "en": "Sunday, 6 December",
+                  "de": "Sonntag, 6. Dezember",
+                  "fr": "Dimanche 6 décembre",
+                  "it": "Domenica 6 dicembre",
+                  "ru": "Воскресенье, 6 декабря",
+                  "uk": "Неділя, 6 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "00:30 Discomóvil",
+                  "en": "00:30 Mobile disco party",
+                  "de": "00:30 Discoparty",
+                  "fr": "00:30 Soirée disco",
+                  "it": "00:30 Serata in discoteca",
+                  "ru": "00:30 Ночная дискотека",
+                  "uk": "00:30 Нічна дискотека"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
   }
 ]

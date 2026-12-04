@@ -1195,7 +1195,7 @@
       40.09349760741516
     ],
     "updateBadge": {
-      "enabled": false,
+      "enabled": true,
       "key": "Biblioteca_default_mvo1xp2n_2t",
       "anchor": [
         0.93,
