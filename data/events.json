@@ -7,14 +7,14 @@
     ],
     "updateBadge": {
       "enabled": true,
-      "key": "event_001_default_mx98dozf_2n",
+      "key": "event_001_default_mxxtjtmd_46",
       "anchor": [
         0.89,
         0.21
       ]
     },
     "default": {
-      "icon": "media/icons/Cristmas.png",
+      "icon": "media/icons/Korona.png",
       "iconSize": 48,
       "card": {
         "style": "event",
@@ -23,41 +23,35 @@
             "type": "text",
             "style": "S1",
             "text": {
-              "es": "Mercado Navideño · Plaza Mayor",
-              "en": "Christmas Market · Main Stage",
-              "de": "Weihnachtsmarkt · Hauptbühne",
-              "fr": "Marché de Noël · Scène principale",
-              "it": "Mercatino di Natale · Palco principale",
-              "ru": "Рождественская ярмарка · Главная сцена",
-              "uk": "Різдвяний ярмарок · Головна сцена"
+              "es": "Reyes Magos · Plaza Mayor",
+              "en": "Three Kings · Plaza Mayor",
+              "de": "Heilige Drei Könige · Plaza Mayor",
+              "fr": "Rois mages · Plaza Mayor",
+              "it": "Re Magi · Plaza Mayor",
+              "ru": "Три короля · Plaza Mayor",
+              "uk": "Три королі · Plaza Mayor"
             }
           },
           {
             "type": "text",
             "style": "S2",
             "text": {
-              "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
-              "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
-              "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
-              "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
-              "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
-              "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
-              "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+              "es": "Vive la magia de los Reyes Magos",
+              "en": "Experience the magic of the Three Kings",
+              "de": "Erleben Sie den Zauber der Heiligen Drei Könige",
+              "fr": "Vivez la magie des Rois mages",
+              "it": "Vivi la magia dei Re Magi",
+              "ru": "Окунитесь в волшебство праздника Трёх королей",
+              "uk": "Пориньте в чарівну атмосферу свята Трьох королів"
             }
           },
           {
             "type": "text",
-            "style": "S2",
-            "text": {
-              "es": "Viernes, 4 de diciembre"
-            }
+            "style": "S2"
           },
           {
             "type": "text",
-            "style": "S3",
-            "text": {
-              "es": "12:00 Actuación de la Asociación Alma de Mariposa\n18:00 Espectáculo con encendido de luces navideñas\n19:00 Marlow y el secreto de la Navidad\n20:00 Canciones navideñas con Yamile Wilson"
-            }
+            "style": "S3"
           }
         ],
         "image": "media/cards/Mayor_Cr_card.jpg"
@@ -66,8 +60,8 @@
     "active": true,
     "visible": true,
     "availability": {
-      "from": "2026-12-04",
-      "to": "2026-12-08"
+      "from": "2026-12-21",
+      "to": "2027-01-05"
     },
     "scheduled": [
       {
@@ -75,11 +69,12 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-04",
-          "to": "2026-12-04"
+          "from": "2026-12-21",
+          "to": "2026-12-23",
+          "timeTo": "15:00"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_01_mx983oh3_2a"
+          "key": "event_001_scheduled_01_mxxspdvg_18"
         },
         "override": {
           "card": {
@@ -88,52 +83,52 @@
                 "type": "text",
                 "style": "S1",
                 "text": {
-                  "es": "Mercado Navideño · Plaza Mayor",
-                  "en": "Christmas Market · Main Stage",
-                  "de": "Weihnachtsmarkt · Hauptbühne",
-                  "fr": "Marché de Noël · Scène principale",
-                  "it": "Mercatino di Natale · Palco principale",
-                  "ru": "Рождественская ярмарка · Главная сцена",
-                  "uk": "Різдвяний ярмарок · Головна сцена"
+                  "es": "Navidad · Plaza Mayor",
+                  "en": "Christmas · Plaza Mayor",
+                  "de": "Weihnachten · Plaza Mayor",
+                  "fr": "Noël · Plaza Mayor",
+                  "it": "Natale · Plaza Mayor",
+                  "ru": "Рождество · Plaza Mayor",
+                  "uk": "Різдво · Plaza Mayor"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
-                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
-                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
-                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
-                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
-                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
-                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                  "es": "Celebra la Navidad en el corazón de Oropesa del Mar",
+                  "en": "Celebrate Christmas in the heart of Oropesa del Mar",
+                  "de": "Feiern Sie Weihnachten im Herzen von Oropesa del Mar",
+                  "fr": "Fêtez Noël au cœur d’Oropesa del Mar",
+                  "it": "Festeggia il Natale nel cuore di Oropesa del Mar",
+                  "ru": "Отпразднуйте Рождество в самом сердце Оропесы",
+                  "uk": "Відсвяткуйте Різдво в самому серці Оропеси"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Viernes, 4 de diciembre",
-                  "en": "Friday, 4 December",
-                  "de": "Freitag, 4. Dezember",
-                  "fr": "Vendredi 4 décembre",
-                  "it": "Venerdì 4 dicembre",
-                  "ru": "Пятница, 4 декабря",
-                  "uk": "П’ятниця, 4 грудня"
+                  "es": "Miércoles, 23 de diciembre",
+                  "en": "Wednesday 23 December",
+                  "de": "Mittwoch, 23. Dezember",
+                  "fr": "Mercredi 23 décembre",
+                  "it": "Mercoledì 23 dicembre",
+                  "ru": "Среда, 23 декабря",
+                  "uk": "Середа, 23 грудня"
                 }
               },
               {
                 "type": "text",
                 "style": "S3",
                 "text": {
-                  "es": "12:00 Actuación de la Asociación Alma de Mariposa\n18:00 Espectáculo con encendido de luces navideñas\n19:00 Marlow y el secreto de la Navidad\n20:00 Canciones navideñas con Yamile Wilson",
-                  "en": "12:00 Performance by Alma de Mariposa Association\n18:00 Show and Christmas lights switch-on\n19:00 Marlow and the Secret of Christmas\n20:00 Christmas songs with Yamile Wilson",
-                  "de": "12:00 Auftritt des Vereins Alma de Mariposa\n18:00 Show mit Einschalten der Weihnachtsbeleuchtung\n19:00 Marlow und das Geheimnis von Weihnachten\n20:00 Weihnachtslieder mit Yamile Wilson",
-                  "fr": "12:00 Spectacle de l'association Alma de Mariposa\n18:00 Spectacle et illumination de Noël\n19:00 Marlow et le secret de Noël\n20:00 Chansons de Noël avec Yamile Wilson",
-                  "it": "12:00 Esibizione dell'associazione Alma de Mariposa\n18:00 Spettacolo con accensione delle luci natalizie\n19:00 Marlow e il segreto del Natale\n20:00 Canzoni natalizie con Yamile Wilson",
-                  "ru": "12:00 Выступление ассоциации Alma de Mariposa\n18:00 Шоу с включением рождественских огней\n19:00 Марлоу и тайна Рождества\n20:00 Рождественские песни с Yamile Wilson",
-                  "uk": "12:00 Виступ асоціації Alma de Mariposa\n18:00 Шоу із запалюванням різдвяних вогнів\n19:00 Марлоу та таємниця Різдва\n20:00 Різдвяні пісні з Yamile Wilson"
+                  "es": "12:00 Teatro infantil y familiar: «Reolid el mago»",
+                  "en": "12:00 Children’s and family theatre: “Reolid the Magician”",
+                  "de": "12:00 Kinder- und Familientheater: „Reolid, der Zauberer“",
+                  "fr": "12:00 Théâtre jeune public et familial : « Reolid le magicien »",
+                  "it": "12:00 Teatro per bambini e famiglie: «Reolid il mago»",
+                  "ru": "12:00 Семейный спектакль «Фокусник Реолид»",
+                  "uk": "12:00 Сімейна вистава «Фокусник Реолід»"
                 }
               }
             ]
@@ -145,11 +140,13 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-05",
-          "to": "2026-12-05"
+          "from": "2026-12-23",
+          "to": "2026-12-24",
+          "timeFrom": "15:00",
+          "timeTo": "20:30"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_02_mx98gzps_31"
+          "key": "event_001_scheduled_02_mxxsu8hd_1m"
         },
         "override": {
           "card": {
@@ -158,52 +155,52 @@
                 "type": "text",
                 "style": "S1",
                 "text": {
-                  "es": "Mercado Navideño · Plaza Mayor",
-                  "en": "Christmas Market · Main Stage",
-                  "de": "Weihnachtsmarkt · Hauptbühne",
-                  "fr": "Marché de Noël · Scène principale",
-                  "it": "Mercatino di Natale · Palco principale",
-                  "ru": "Рождественская ярмарка · Главная сцена",
-                  "uk": "Різдвяний ярмарок · Головна сцена"
+                  "es": "Navidad · Plaza Mayor",
+                  "en": "Christmas · Plaza Mayor",
+                  "de": "Weihnachten · Plaza Mayor",
+                  "fr": "Noël · Plaza Mayor",
+                  "it": "Natale · Plaza Mayor",
+                  "ru": "Рождество · Plaza Mayor",
+                  "uk": "Різдво · Plaza Mayor"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
-                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
-                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
-                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
-                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
-                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
-                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                  "es": "Celebra la Navidad en el corazón de Oropesa del Mar",
+                  "en": "Celebrate Christmas in the heart of Oropesa del Mar",
+                  "de": "Feiern Sie Weihnachten im Herzen von Oropesa del Mar",
+                  "fr": "Fêtez Noël au cœur d’Oropesa del Mar",
+                  "it": "Festeggia il Natale nel cuore di Oropesa del Mar",
+                  "ru": "Отпразднуйте Рождество в самом сердце Оропесы",
+                  "uk": "Відсвяткуйте Різдво в самому серці Оропеси"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Sábado, 5 de diciembre",
-                  "en": "Saturday, 5 December",
-                  "de": "Samstag, 5. Dezember",
-                  "fr": "Samedi 5 décembre",
-                  "it": "Sabato 5 dicembre",
-                  "ru": "Суббота, 5 декабря",
-                  "uk": "Субота, 5 грудня"
+                  "es": "Jueves, 24 de diciembre",
+                  "en": "Thursday 24 December",
+                  "de": "Donnerstag, 24. Dezember",
+                  "fr": "Jeudi 24 décembre",
+                  "it": "Giovedì 24 dicembre",
+                  "ru": "Четверг, 24 декабря",
+                  "uk": "Четвер, 24 грудня"
                 }
               },
               {
                 "type": "text",
                 "style": "S3",
                 "text": {
-                  "es": "12:00 Actuación de la Asociación Alma de Mariposa\n17:30 Actuación Rayo de Oropesa\n18:30 Musical infantil «La Bella y la Bestia»",
-                  "en": "12:00 Performance by Alma de Mariposa Association\n17:30 Rayo de Oropesa performance\n18:30 Children's musical “Beauty and the Beast”",
-                  "de": "12:00 Auftritt des Vereins Alma de Mariposa\n17:30 Auftritt von Rayo de Oropesa\n18:30 Kindermusical „Die Schöne und das Biest“",
-                  "fr": "12:00 Spectacle de l'association Alma de Mariposa\n17:30 Spectacle de Rayo de Oropesa\n18:30 Comédie musicale pour enfants « La Belle et la Bête »",
-                  "it": "12:00 Esibizione dell'associazione Alma de Mariposa\n17:30 Esibizione di Rayo de Oropesa\n18:30 Musical per bambini «La Bella e la Bestia»",
-                  "ru": "12:00 Выступление ассоциации Alma de Mariposa\n17:30 Выступление Rayo de Oropesa\n18:30 Детский мюзикл «Красавица и чудовище»",
-                  "uk": "12:00 Виступ асоціації Alma de Mariposa\n17:30 Виступ Rayo de Oropesa\n18:30 Дитячий мюзикл «Красуня і чудовисько»"
+                  "es": "11:00 Juegos infantiles\n17:30 Tardeo de «Tardebuena» con DJ Jordi Martínez",
+                  "en": "11:00 Children’s games\n17:30 Christmas Eve afternoon party with DJ Jordi Martínez",
+                  "de": "11:00 Kinderspiele\n17:30 Nachmittagsparty an Heiligabend mit DJ Jordi Martínez",
+                  "fr": "11:00 Jeux pour enfants\n17:30 Fête de l’après-midi du réveillon de Noël avec DJ Jordi Martínez",
+                  "it": "11:00 Giochi per bambini\n17:30 Festa pomeridiana della vigilia di Natale con DJ Jordi Martínez",
+                  "ru": "11:00 Детские игры\n17:30 Рождественская вечеринка с DJ Jordi Martínez",
+                  "uk": "11:00 Дитячі ігри\n17:30 Різдвяна вечірка з DJ Jordi Martínez"
                 }
               }
             ]
@@ -215,11 +212,13 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-06",
-          "to": "2026-12-06"
+          "from": "2026-12-24",
+          "to": "2026-12-26",
+          "timeFrom": "20:30",
+          "timeTo": "21:00"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_03_mx98ki0n_3f"
+          "key": "event_001_scheduled_03_mxxsywa5_20"
         },
         "override": {
           "card": {
@@ -228,52 +227,52 @@
                 "type": "text",
                 "style": "S1",
                 "text": {
-                  "es": "Mercado Navideño · Plaza Mayor",
-                  "en": "Christmas Market · Main Stage",
-                  "de": "Weihnachtsmarkt · Hauptbühne",
-                  "fr": "Marché de Noël · Scène principale",
-                  "it": "Mercatino di Natale · Palco principale",
-                  "ru": "Рождественская ярмарка · Главная сцена",
-                  "uk": "Різдвяний ярмарок · Головна сцена"
+                  "es": "Navidad · Plaza Mayor",
+                  "en": "Christmas · Plaza Mayor",
+                  "de": "Weihnachten · Plaza Mayor",
+                  "fr": "Noël · Plaza Mayor",
+                  "it": "Natale · Plaza Mayor",
+                  "ru": "Рождество · Plaza Mayor",
+                  "uk": "Різдво · Plaza Mayor"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
-                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
-                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
-                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
-                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
-                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
-                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                  "es": "Celebra la Navidad en el corazón de Oropesa del Mar",
+                  "en": "Celebrate Christmas in the heart of Oropesa del Mar",
+                  "de": "Feiern Sie Weihnachten im Herzen von Oropesa del Mar",
+                  "fr": "Fêtez Noël au cœur d’Oropesa del Mar",
+                  "it": "Festeggia il Natale nel cuore di Oropesa del Mar",
+                  "ru": "Отпразднуйте Рождество в самом сердце Оропесы",
+                  "uk": "Відсвяткуйте Різдво в самому серці Оропеси"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Domingo, 6 de diciembre",
-                  "en": "Sunday, 6 December",
-                  "de": "Sonntag, 6. Dezember",
-                  "fr": "Dimanche 6 décembre",
-                  "it": "Domenica 6 dicembre",
-                  "ru": "Воскресенье, 6 декабря",
-                  "uk": "Неділя, 6 грудня"
+                  "es": "Sábado, 26 de diciembre",
+                  "en": "Saturday 26 December",
+                  "de": "Samstag, 26. Dezember",
+                  "fr": "Samedi 26 décembre",
+                  "it": "Sabato 26 dicembre",
+                  "ru": "Суббота, 26 декабря",
+                  "uk": "Субота, 26 грудня"
                 }
               },
               {
                 "type": "text",
                 "style": "S3",
                 "text": {
-                  "es": "18:00 Villancicos a cargo de la Diputación de Castellón\n19:00 Concierto de Juan Maqueda (pop español)\n21:30 Actuación de Christmas Band",
-                  "en": "18:00 Christmas carols presented by the Castellón Provincial Council\n19:00 Juan Maqueda concert (Spanish pop)\n21:30 Christmas Band performance",
-                  "de": "18:00 Weihnachtslieder der Provinzverwaltung Castellón\n19:00 Konzert von Juan Maqueda (spanischer Pop)\n21:30 Auftritt der Christmas Band",
-                  "fr": "18:00 Chants de Noël proposés par la Diputación de Castellón\n19:00 Concert de Juan Maqueda (pop espagnole)\n21:30 Spectacle de Christmas Band",
-                  "it": "18:00 Canti natalizi a cura della Diputación de Castellón\n19:00 Concerto di Juan Maqueda (pop spagnolo)\n21:30 Esibizione della Christmas Band",
-                  "ru": "18:00 Рождественские песни от администрации провинции Кастельон\n19:00 Концерт Juan Maqueda (испанская поп-музыка)\n21:30 Выступление Christmas Band",
-                  "uk": "18:00 Різдвяні пісні від адміністрації провінції Кастельйон\n19:00 Концерт Juan Maqueda (іспанська попмузика)\n21:30 Виступ Christmas Band"
+                  "es": "11:00 Juegos infantiles\n18:00 Tardeo con Five Cover Band",
+                  "en": "11:00 Children’s games\n18:00 Live music with Five Cover Band",
+                  "de": "11:00 Kinderspiele\n18:00 Livemusik mit Five Cover Band",
+                  "fr": "11:00 Jeux pour enfants\n18:00 Concert de Five Cover Band",
+                  "it": "11:00 Giochi per bambini\n18:00 Concerto dei Five Cover Band",
+                  "ru": "11:00 Детские игры\n18:00 Концерт Five Cover Band",
+                  "uk": "11:00 Дитячі ігри\n18:00 Концерт Five Cover Band"
                 }
               }
             ]
@@ -285,11 +284,13 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-07",
-          "to": "2026-12-07"
+          "from": "2026-12-26",
+          "to": "2026-12-27",
+          "timeFrom": "21:00",
+          "timeTo": "15:15"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_04_mx98nrma_3t"
+          "key": "event_001_scheduled_04_mxxt2t49_2i"
         },
         "override": {
           "card": {
@@ -298,52 +299,52 @@
                 "type": "text",
                 "style": "S1",
                 "text": {
-                  "es": "Mercado Navideño · Plaza Mayor",
-                  "en": "Christmas Market · Main Stage",
-                  "de": "Weihnachtsmarkt · Hauptbühne",
-                  "fr": "Marché de Noël · Scène principale",
-                  "it": "Mercatino di Natale · Palco principale",
-                  "ru": "Рождественская ярмарка · Главная сцена",
-                  "uk": "Різдвяний ярмарок · Головна сцена"
+                  "es": "Navidad · Plaza Mayor",
+                  "en": "Christmas · Plaza Mayor",
+                  "de": "Weihnachten · Plaza Mayor",
+                  "fr": "Noël · Plaza Mayor",
+                  "it": "Natale · Plaza Mayor",
+                  "ru": "Рождество · Plaza Mayor",
+                  "uk": "Різдво · Plaza Mayor"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
-                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
-                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
-                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
-                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
-                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
-                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                  "es": "Celebra la Navidad en el corazón de Oropesa del Mar",
+                  "en": "Celebrate Christmas in the heart of Oropesa del Mar",
+                  "de": "Feiern Sie Weihnachten im Herzen von Oropesa del Mar",
+                  "fr": "Fêtez Noël au cœur d’Oropesa del Mar",
+                  "it": "Festeggia il Natale nel cuore di Oropesa del Mar",
+                  "ru": "Отпразднуйте Рождество в самом сердце Оропесы",
+                  "uk": "Відсвяткуйте Різдво в самому серці Оропеси"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Lunes, 7 de diciembre",
-                  "en": "Monday, 7 December",
-                  "de": "Montag, 7. Dezember",
-                  "fr": "Lundi 7 décembre",
-                  "it": "Lunedì 7 dicembre",
-                  "ru": "Понедельник, 7 декабря",
-                  "uk": "Понеділок, 7 грудня"
+                  "es": "Domingo, 27 de diciembre",
+                  "uk": "Неділя, 27 грудня",
+                  "en": "Sunday 27 December",
+                  "de": "Sonntag, 27. Dezember",
+                  "fr": "Dimanche 27 décembre",
+                  "it": "Domenica 27 dicembre",
+                  "ru": "Воскресенье, 27 декабря"
                 }
               },
               {
                 "type": "text",
                 "style": "S3",
                 "text": {
-                  "es": "12:00 Masterclass de Oropesa Zumba\n18:00 Concierto Bosko Band\n20:00 Concierto Soundtrack",
-                  "en": "12:00 Oropesa Zumba masterclass\n18:00 Bosko Band concert\n20:00 Soundtrack concert",
-                  "de": "12:00 Zumba-Masterclass mit Oropesa Zumba\n18:00 Konzert der Bosko Band\n20:00 Konzert von Soundtrack",
-                  "fr": "12:00 Masterclass avec Oropesa Zumba\n18:00 Concert de Bosko Band\n20:00 Concert de Soundtrack",
-                  "it": "12:00 Masterclass di Oropesa Zumba\n18:00 Concerto dei Bosko Band\n20:00 Concerto dei Soundtrack",
-                  "ru": "12:00 Мастер-класс по зумбе от Oropesa Zumba\n18:00 Концерт Bosko Band\n20:00 Концерт Soundtrack",
-                  "uk": "12:00 Майстер-клас із зумби від Oropesa Zumba\n18:00 Концерт Bosko Band\n20:00 Концерт Soundtrack"
+                  "es": "11:30 Carrera infantil San Silvestre\n12:00 Carrera San Silvestre. Salida desde Plaza Mayor\n12:15 Actuación de DJ Felipe Roig",
+                  "uk": "11:30 Дитячий забіг San Silvestre\n12:00 Забіг San Silvestre. Старт на Plaza Mayor\n12:15 Виступ DJ Felipe Roig",
+                  "en": "11:30 Children’s San Silvestre race\n12:00 San Silvestre race. Start at Plaza Mayor\n12:15 DJ Felipe Roig",
+                  "de": "11:30 San-Silvestre-Kinderlauf\n12:00 San-Silvestre-Lauf. Start an der Plaza Mayor\n12:15 Auftritt von DJ Felipe Roig",
+                  "fr": "11:30 Course San Silvestre pour les enfants\n12:00 Course San Silvestre. Départ de la Plaza Mayor\n12:15 Animation musicale avec DJ Felipe Roig",
+                  "it": "11:30 Corsa San Silvestre per bambini\n12:00 Corsa San Silvestre. Partenza da Plaza Mayor\n12:15 Esibizione di DJ Felipe Roig",
+                  "ru": "11:30 Детский забег San Silvestre\n12:00 Забег San Silvestre. Старт на Plaza Mayor\n12:15 Выступление DJ Felipe Roig"
                 }
               }
             ]
@@ -355,11 +356,13 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-08",
-          "to": "2026-12-08"
+          "from": "2026-12-27",
+          "to": "2026-12-30",
+          "timeFrom": "15:15",
+          "timeTo": "15:00"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_05_mx98ri2s_47"
+          "key": "event_001_scheduled_05_mxxt6mnf_2w"
         },
         "override": {
           "card": {
@@ -368,52 +371,339 @@
                 "type": "text",
                 "style": "S1",
                 "text": {
-                  "es": "Mercado Navideño · Plaza Mayor",
-                  "en": "Christmas Market · Main Stage",
-                  "de": "Weihnachtsmarkt · Hauptbühne",
-                  "fr": "Marché de Noël · Scène principale",
-                  "it": "Mercatino di Natale · Palco principale",
-                  "ru": "Рождественская ярмарка · Главная сцена",
-                  "uk": "Різдвяний ярмарок · Головна сцена"
+                  "es": "Navidad · Plaza Mayor",
+                  "en": "Christmas · Plaza Mayor",
+                  "de": "Weihnachten · Plaza Mayor",
+                  "fr": "Noël · Plaza Mayor",
+                  "it": "Natale · Plaza Mayor",
+                  "ru": "Рождество · Plaza Mayor",
+                  "uk": "Різдво · Plaza Mayor"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Escenario principal del XX Mercado Navideño. Conciertos, espectáculos y actuaciones navideñas",
-                  "en": "Main stage of the 20th Christmas Market. Concerts, shows and festive performances",
-                  "de": "Hauptbühne des 20. Weihnachtsmarktes. Konzerte, Shows und weihnachtliche Aufführungen",
-                  "fr": "Scène principale du 20e marché de Noël. Concerts, spectacles et animations festives",
-                  "it": "Palco principale del 20° Mercatino di Natale. Concerti, spettacoli ed esibizioni natalizie",
-                  "ru": "Главная сцена XX рождественской ярмарки. Концерты, спектакли и праздничные представления",
-                  "uk": "Головна сцена XX різдвяного ярмарку. Концерти, вистави та святкові виступи"
+                  "es": "Celebra la Navidad en el corazón de Oropesa del Mar",
+                  "en": "Celebrate Christmas in the heart of Oropesa del Mar",
+                  "de": "Feiern Sie Weihnachten im Herzen von Oropesa del Mar",
+                  "fr": "Fêtez Noël au cœur d’Oropesa del Mar",
+                  "it": "Festeggia il Natale nel cuore di Oropesa del Mar",
+                  "ru": "Отпразднуйте Рождество в самом сердце Оропесы",
+                  "uk": "Відсвяткуйте Різдво в самому серці Оропеси"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Martes, 8 de diciembre",
-                  "en": "Tuesday, 8 December",
-                  "de": "Dienstag, 8. Dezember",
-                  "fr": "Mardi 8 décembre",
-                  "it": "Martedì 8 dicembre",
-                  "ru": "Вторник, 8 декабря",
-                  "uk": "Вівторок, 8 грудня"
+                  "es": "Miércoles, 30 de diciembre",
+                  "en": "Wednesday 30 December",
+                  "de": "Mittwoch, 30. Dezember",
+                  "fr": "Mercredi 30 décembre",
+                  "it": "Mercoledì 30 dicembre",
+                  "ru": "Среда, 30 декабря",
+                  "uk": "Середа, 30 грудня"
                 }
               },
               {
                 "type": "text",
                 "style": "S3",
                 "text": {
-                  "es": "12:45 Zambomba navideña",
-                  "en": "12:45 Traditional Spanish Christmas music celebration (Zambomba)",
-                  "de": "12:45 Traditionelles spanisches Weihnachtsmusikfest (Zambomba)",
-                  "fr": "12:45 Fête musicale traditionnelle de Noël (Zambomba)",
-                  "it": "12:45 Festa musicale natalizia tradizionale spagnola (Zambomba)",
-                  "ru": "12:45 Zambomba — традиционное испанское рождественское музыкальное представление",
-                  "uk": "12:45 Zambomba — традиційне іспанське різдвяне музичне свято"
+                  "es": "12:00 Teatro infantil y familiar: «Los juguetes cobran vida»",
+                  "en": "12:00 Children’s and family theatre: “Toys Come to Life”",
+                  "de": "12:00 Kinder- und Familientheater: „Spielzeug erwacht zum Leben“",
+                  "fr": "12:00 Théâtre jeune public et familial : « Les jouets prennent vie »",
+                  "it": "12:00 Teatro per bambini e famiglie: «I giocattoli prendono vita»",
+                  "ru": "12:00 Семейный спектакль «Игрушки оживают»",
+                  "uk": "12:00 Сімейна вистава «Іграшки оживають»"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_06",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-30",
+          "to": "2026-12-31",
+          "timeFrom": "15:00"
+        },
+        "updateBadge": {
+          "key": "event_001_scheduled_06_mxxtglxu_3r"
+        },
+        "override": {
+          "icon": "media/icons/Vinograd.png",
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Año Nuevo · Plaza Mayor",
+                  "en": "New Year · Plaza Mayor",
+                  "de": "Neujahr · Plaza Mayor",
+                  "fr": "Nouvel An · Plaza Mayor",
+                  "it": "Capodanno · Plaza Mayor",
+                  "ru": "Новый год · Plaza Mayor",
+                  "uk": "Новий рік · Plaza Mayor"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Despide el año en un ambiente festivo",
+                  "en": "Say goodbye to the year in a festive atmosphere",
+                  "de": "Verabschieden Sie das Jahr in festlicher Atmosphäre",
+                  "fr": "Dites adieu à l’année dans une ambiance festive",
+                  "it": "Saluta l’anno che si conclude in un’atmosfera di festa",
+                  "ru": "Провожаем уходящий год в праздничной атмосфере",
+                  "uk": "Проводжаємо рік, що минає, у святковій атмосфері"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Jueves, 31 de diciembre",
+                  "en": "Thursday 31 December",
+                  "de": "Donnerstag, 31. Dezember",
+                  "fr": "Jeudi 31 décembre",
+                  "it": "Giovedì 31 dicembre",
+                  "ru": "Четверг, 31 декабря",
+                  "uk": "Четвер, 31 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "12:00 Campanadas infantiles con Rico y Lunita",
+                  "en": "12:00 Children’s New Year countdown with Rico and Lunita",
+                  "de": "12:00 Silvester-Countdown für Kinder mit Rico und Lunita",
+                  "fr": "12:00 Compte à rebours du Nouvel An pour les enfants avec Rico et Lunita",
+                  "it": "12:00 Conto alla rovescia di Capodanno per bambini con Rico e Lunita",
+                  "ru": "12:00 Детский Новый год с Rico и Lunita",
+                  "uk": "12:00 Дитяче святкування Нового року з Rico та Lunita"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_07",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2027-01-01",
+          "to": "2027-01-02",
+          "timeTo": "21:00"
+        },
+        "updateBadge": {
+          "key": "event_001_scheduled_07_mxxtndgz_4k"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Reyes Magos · Plaza Mayor",
+                  "en": "Three Kings · Plaza Mayor",
+                  "de": "Heilige Drei Könige · Plaza Mayor",
+                  "fr": "Rois mages · Plaza Mayor",
+                  "it": "Re Magi · Plaza Mayor",
+                  "ru": "Три короля · Plaza Mayor",
+                  "uk": "Три королі · Plaza Mayor"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Vive la magia de los Reyes Magos",
+                  "en": "Experience the magic of the Three Kings",
+                  "de": "Erleben Sie den Zauber der Heiligen Drei Könige",
+                  "fr": "Vivez la magie des Rois mages",
+                  "it": "Vivi la magia dei Re Magi",
+                  "ru": "Окунитесь в волшебство праздника Трёх королей",
+                  "uk": "Пориньте в чарівну атмосферу свята Трьох королів"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Sábado, 2 de enero",
+                  "en": "Saturday 2 January",
+                  "de": "Samstag, 2. Januar",
+                  "fr": "Samedi 2 janvier",
+                  "it": "Sabato 2 gennaio",
+                  "ru": "Суббота, 2 января",
+                  "uk": "Субота, 2 січня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "12:00 Teatro infantil y familiar: «La mar de piratas»\n18:00 Visita del Cartero Real",
+                  "en": "12:00 Children’s and family theatre: “A Sea of Pirates”\n18:00 Visit from the Royal Postman",
+                  "de": "12:00 Kinder- und Familientheater: „Ein Meer voller Piraten“\n18:00 Besuch des königlichen Postboten",
+                  "fr": "12:00 Théâtre jeune public et familial : « Une mer de pirates »\n18:00 Visite du facteur royal",
+                  "it": "12:00 Teatro per bambini e famiglie: «Un mare di pirati»\n18:00 Visita del postino reale",
+                  "ru": "12:00 Семейный спектакль «Море пиратов»\n18:00 Визит королевского почтальона",
+                  "uk": "12:00 Сімейна вистава «Море піратів»\n18:00 Візит королівського листоноші"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_08",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2027-01-02",
+          "to": "2026-12-03",
+          "timeFrom": "21:00",
+          "timeTo": "14:00"
+        },
+        "updateBadge": {
+          "key": "event_001_scheduled_08_mxxtqskt_4y"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Reyes Magos · Plaza Mayor",
+                  "en": "Three Kings · Plaza Mayor",
+                  "de": "Heilige Drei Könige · Plaza Mayor",
+                  "fr": "Rois mages · Plaza Mayor",
+                  "it": "Re Magi · Plaza Mayor",
+                  "ru": "Три короля · Plaza Mayor",
+                  "uk": "Три королі · Plaza Mayor"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Vive la magia de los Reyes Magos",
+                  "en": "Experience the magic of the Three Kings",
+                  "de": "Erleben Sie den Zauber der Heiligen Drei Könige",
+                  "fr": "Vivez la magie des Rois mages",
+                  "it": "Vivi la magia dei Re Magi",
+                  "ru": "Окунитесь в волшебство праздника Трёх королей",
+                  "uk": "Пориньте в чарівну атмосферу свята Трьох королів"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Domingo, 3 de enero",
+                  "en": "Sunday 3 January",
+                  "de": "Sonntag, 3. Januar",
+                  "fr": "Dimanche 3 janvier",
+                  "it": "Domenica 3 gennaio",
+                  "ru": "Воскресенье, 3 января",
+                  "uk": "Неділя, 3 січня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "11:00 Juegos infantiles",
+                  "en": "11:00 Children’s games",
+                  "de": "11:00 Kinderspiele",
+                  "fr": "11:00 Jeux pour enfants",
+                  "it": "11:00 Giochi per bambini",
+                  "ru": "11:00 Детские игры",
+                  "uk": "11:00 Дитячі ігри"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_09",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2027-01-03",
+          "to": "2027-01-06",
+          "timeFrom": "14:00",
+          "timeTo": "03:00"
+        },
+        "updateBadge": {
+          "key": "event_001_scheduled_09_mxxtvv90_5k"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Reyes Magos · Plaza Mayor",
+                  "en": "Three Kings · Plaza Mayor",
+                  "de": "Heilige Drei Könige · Plaza Mayor",
+                  "fr": "Rois mages · Plaza Mayor",
+                  "it": "Re Magi · Plaza Mayor",
+                  "ru": "Три короля · Plaza Mayor",
+                  "uk": "Три королі · Plaza Mayor"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Vive la magia de los Reyes Magos",
+                  "en": "Experience the magic of the Three Kings",
+                  "de": "Erleben Sie den Zauber der Heiligen Drei Könige",
+                  "fr": "Vivez la magie des Rois mages",
+                  "it": "Vivi la magia dei Re Magi",
+                  "ru": "Окунитесь в волшебство праздника Трёх королей",
+                  "uk": "Пориньте в чарівну атмосферу свята Трьох королів"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Martes, 5 de enero",
+                  "en": "Tuesday 5 January",
+                  "de": "Dienstag, 5. Januar",
+                  "fr": "Mardi 5 janvier",
+                  "it": "Martedì 5 gennaio",
+                  "ru": "Вторник, 5 января",
+                  "uk": "Вівторок, 5 січня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "Después de las 18:00 Final de la Cabalgata de Reyes Magos",
+                  "en": "After 18:00 Three Kings Parade finale",
+                  "de": "Nach 18:00 Uhr Abschluss des Dreikönigsumzugs",
+                  "fr": "Après 18 h Fin du défilé des Rois mages",
+                  "it": "Dopo le 18:00 Conclusione della sfilata dei Re Magi",
+                  "ru": "После 18:00 Завершение праздничного шествия Трёх королей",
+                  "uk": "Після 18:00 Завершення святкової ходи Трьох королів"
                 }
               }
             ]
