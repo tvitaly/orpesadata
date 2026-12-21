@@ -713,7 +713,7 @@
     ],
     "updateBadge": {
       "enabled": true,
-      "key": "event_002_default_mx9azz95_8s",
+      "key": "event_002_default_mxxutgxr_14",
       "anchor": [
         0.88,
         0.16
@@ -727,55 +727,19 @@
         "blocks": [
           {
             "type": "text",
-            "style": "S1",
-            "text": {
-              "es": "Cena solidaria y discomóvil",
-              "en": "Charity Dinner and Disco",
-              "de": "Benefizabendessen und Disco",
-              "fr": "Dîner solidaire et soirée disco",
-              "it": "Cena di solidarietà e discoteca",
-              "ru": "Благотворительный ужин и дискотека",
-              "uk": "Благодійна вечеря та дискотека"
-            }
+            "style": "S1"
           },
           {
             "type": "text",
-            "style": "S2",
-            "text": {
-              "es": "Noche del 5 al 6 de diciembre en el Recinto Multiusos. Colaboran la Concejalía de Fiestas y la Asociación Som Orpesa.",
-              "en": "Night of 5–6 December at Recinto Multiusos. Supported by the municipal Festivities Department and Som Orpesa Association.",
-              "de": "In der Nacht vom 5. auf den 6. Dezember im Recinto Multiusos. Mit Unterstützung der städtischen Festabteilung und des Vereins Som Orpesa.",
-              "fr": "Dans la nuit du 5 au 6 décembre au Recinto Multiusos. Avec le soutien du service municipal des fêtes et de l'association Som Orpesa.",
-              "it": "Nella notte tra il 5 e il 6 dicembre al Recinto Multiusos. Con la collaborazione dell'assessorato alle feste e dell'associazione Som Orpesa.",
-              "ru": "В ночь с 5 на 6 декабря в Recinto Multiusos. При поддержке муниципального отдела праздников и ассоциации Som Orpesa.",
-              "uk": "У ніч із 5 на 6 грудня в Recinto Multiusos. За підтримки муніципального відділу свят та асоціації Som Orpesa."
-            }
+            "style": "S2"
           },
           {
             "type": "text",
-            "style": "S2",
-            "text": {
-              "es": "Sábado, 5 de diciembre",
-              "en": "Saturday, 5 December",
-              "de": "Samstag, 5. Dezember",
-              "fr": "Samedi 5 décembre",
-              "it": "Sabato 5 dicembre",
-              "ru": "Суббота, 5 декабря",
-              "uk": "Субота, 5 грудня"
-            }
+            "style": "S2"
           },
           {
             "type": "text",
-            "style": "S3",
-            "text": {
-              "es": "22:00 Cena solidaria\n00:30 Discomóvil (madrugada del 6 de diciembre)",
-              "en": "22:00 Charity dinner\n00:30 Disco party (early hours of 6 December)",
-              "de": "22:00 Benefizabendessen\n00:30 Discoparty (Nacht zum 6. Dezember)",
-              "fr": "22:00 Dîner solidaire\n00:30 Soirée disco (dans la nuit du 5 au 6 décembre)",
-              "it": "22:00 Cena di solidarietà\n00:30 Discoteca (notte tra il 5 e il 6 dicembre)",
-              "ru": "22:00 Благотворительный ужин\n00:30 Ночная дискотека (уже 6 декабря)",
-              "uk": "22:00 Благодійна вечеря\n00:30 Нічна дискотека (вже 6 грудня)"
-            }
+            "style": "S3"
           }
         ],
         "image": "media/cards/Disko_Crist_card.jpg"
@@ -784,8 +748,8 @@
     "active": true,
     "visible": true,
     "availability": {
-      "from": "2026-12-04",
-      "to": "2026-12-06"
+      "from": "2026-12-21",
+      "to": "2027-01-06"
     },
     "scheduled": [
       {
@@ -793,11 +757,11 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-06",
-          "to": "2026-12-06"
+          "from": "2026-12-21",
+          "to": "2026-12-23"
         },
         "updateBadge": {
-          "key": "event_002_scheduled_01_mx9b3y3h_97"
+          "key": "event_002_scheduled_01_mxxuyo45_20"
         },
         "override": {
           "card": {
@@ -806,52 +770,264 @@
                 "type": "text",
                 "style": "S1",
                 "text": {
-                  "es": "Cena solidaria y discomóvil",
-                  "en": "Charity Dinner and Disco",
-                  "de": "Benefizabendessen und Disco",
-                  "fr": "Dîner solidaire et soirée disco",
-                  "it": "Cena di solidarietà e discoteca",
-                  "ru": "Благотворительный ужин и дискотека",
-                  "uk": "Благодійна вечеря та дискотека"
+                  "es": "Navidad · Recinto Multiusos",
+                  "en": "Christmas · Recinto Multiusos",
+                  "de": "Weihnachten · Recinto Multiusos",
+                  "fr": "Noël · Recinto Multiusos",
+                  "it": "Natale · Recinto Multiusos",
+                  "ru": "Рождество · Recinto Multiusos",
+                  "uk": "Різдво · Recinto Multiusos"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Noche del 5 al 6 de diciembre en el Recinto Multiusos. Colaboran la Concejalía de Fiestas y la Asociación Som Orpesa.",
-                  "en": "Night of 5–6 December at Recinto Multiusos. Supported by the municipal Festivities Department and Som Orpesa Association.",
-                  "de": "In der Nacht vom 5. auf den 6. Dezember im Recinto Multiusos. Mit Unterstützung der städtischen Festabteilung und des Vereins Som Orpesa.",
-                  "fr": "Dans la nuit du 5 au 6 décembre au Recinto Multiusos. Avec le soutien du service municipal des fêtes et de l'association Som Orpesa.",
-                  "it": "Nella notte tra il 5 e il 6 dicembre al Recinto Multiusos. Con la collaborazione dell'assessorato alle feste e dell'associazione Som Orpesa.",
-                  "ru": "В ночь с 5 на 6 декабря в Recinto Multiusos. При поддержке муниципального отдела праздников и ассоциации Som Orpesa.",
-                  "uk": "У ніч із 5 на 6 грудня в Recinto Multiusos. За підтримки муніципального відділу свят та асоціації Som Orpesa."
+                  "es": "Celebraciones y ambiente navideño",
+                  "en": "Christmas celebrations and festive atmosphere",
+                  "de": "Weihnachtsfeiern und festliche Stimmung",
+                  "fr": "Célébrations et ambiance de Noël",
+                  "it": "Festeggiamenti e atmosfera natalizia",
+                  "ru": "Рождественские праздники и праздничная атмосфера",
+                  "uk": "Різдвяні святкування та святкова атмосфера"
                 }
               },
               {
                 "type": "text",
                 "style": "S2",
                 "text": {
-                  "es": "Domingo, 6 de diciembre",
-                  "en": "Sunday, 6 December",
-                  "de": "Sonntag, 6. Dezember",
-                  "fr": "Dimanche 6 décembre",
-                  "it": "Domenica 6 dicembre",
-                  "ru": "Воскресенье, 6 декабря",
-                  "uk": "Неділя, 6 грудня"
+                  "es": "Miércoles, 23 de diciembre",
+                  "en": "Wednesday 23 December",
+                  "de": "Mittwoch, 23. Dezember",
+                  "fr": "Mercredi 23 décembre",
+                  "it": "Mercoledì 23 dicembre",
+                  "ru": "Среда, 23 декабря",
+                  "uk": "Середа, 23 грудня"
                 }
               },
               {
                 "type": "text",
                 "style": "S3",
                 "text": {
-                  "es": "00:30 Discomóvil",
-                  "en": "00:30 Mobile disco party",
-                  "de": "00:30 Discoparty",
-                  "fr": "00:30 Soirée disco",
-                  "it": "00:30 Serata in discoteca",
-                  "ru": "00:30 Ночная дискотека",
-                  "uk": "00:30 Нічна дискотека"
+                  "es": "18:00 Visita de Papá Noel y la casa del Grinch",
+                  "en": "18:00 Visit from Santa Claus and the Grinch’s house",
+                  "de": "18:00 Besuch des Weihnachtsmanns und das Haus des Grinch",
+                  "fr": "18:00 Visite du Père Noël et maison du Grinch",
+                  "it": "18:00 Visita di Babbo Natale e casa del Grinch",
+                  "ru": "18:00 Визит Санта-Клауса и домик Гринча",
+                  "uk": "18:00 Візит Санта-Клауса та будиночок Грінча"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_02",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        "updateBadge": {
+          "key": "event_002_scheduled_02_mxxv28up_2s"
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Navidad · Recinto Multiusos",
+                  "en": "Christmas · Recinto Multiusos",
+                  "de": "Weihnachten · Recinto Multiusos",
+                  "fr": "Noël · Recinto Multiusos",
+                  "it": "Natale · Recinto Multiusos",
+                  "ru": "Рождество · Recinto Multiusos",
+                  "uk": "Різдво · Recinto Multiusos"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Celebraciones y ambiente navideño",
+                  "en": "Christmas celebrations and festive atmosphere",
+                  "de": "Weihnachtsfeiern und festliche Stimmung",
+                  "fr": "Célébrations et ambiance de Noël",
+                  "it": "Festeggiamenti e atmosfera natalizia",
+                  "ru": "Рождественские праздники и праздничная атмосфера",
+                  "uk": "Різдвяні святкування та святкова атмосфера"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Viernes, 25 de diciembre",
+                  "en": "Friday 25 December",
+                  "de": "Freitag, 25. Dezember",
+                  "fr": "Vendredi 25 décembre",
+                  "it": "Venerdì 25 dicembre",
+                  "ru": "Пятница, 25 декабря",
+                  "uk": "Пʼятниця, 25 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "01:00 Discomóvil de Nochebuena The End (noche del 24 al 25 de diciembre)",
+                  "en": "01:00 Christmas Eve DJ party: The End (night of 24–25 December)",
+                  "de": "01:00 Heiligabend-DJ-Party The End (Nacht vom 24. auf den 25. Dezember)",
+                  "fr": "01:00 Soirée DJ du réveillon de Noël The End (nuit du 24 au 25 décembre)",
+                  "it": "01:00 Festa con DJ della vigilia di Natale The End (notte tra il 24 e il 25 dicembre)",
+                  "ru": "01:00 Рождественская дискотека The End (в ночь с 24 на 25 декабря)",
+                  "uk": "01:00 Різдвяна дискотека The End (у ніч з 24 на 25 грудня)"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_03",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-26",
+          "to": "2026-12-01"
+        },
+        "updateBadge": {
+          "key": "event_002_scheduled_03_mxxv5vop_3l"
+        },
+        "override": {
+          "icon": "media/icons/Vinograd.png",
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Año Nuevo · Recinto Multiusos",
+                  "en": "New Year · Recinto Multiusos",
+                  "de": "Neujahr · Recinto Multiusos",
+                  "fr": "Nouvel An · Recinto Multiusos",
+                  "it": "Capodanno · Recinto Multiusos",
+                  "ru": "Новый год · Recinto Multiusos",
+                  "uk": "Новий рік · Recinto Multiusos"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Celebra la llegada del Año Nuevo 2027",
+                  "en": "Celebrate the arrival of 2027",
+                  "de": "Feiern Sie den Beginn des neuen Jahres 2027",
+                  "fr": "Fêtez l’arrivée de la nouvelle année 2027",
+                  "it": "Festeggia l’arrivo del nuovo anno 2027",
+                  "ru": "Встречаем Новый 2027 год",
+                  "uk": "Зустрічаємо Новий 2027 рік"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Viernes, 1 de enero",
+                  "en": "Friday 1 January",
+                  "de": "Freitag, 1. Januar",
+                  "fr": "Vendredi 1 janvier",
+                  "it": "Venerdì 1 gennaio",
+                  "ru": "Пятница, 1 января",
+                  "uk": "Пʼятниця, 1 січня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "00:30 Noche de Año Nuevo con la orquesta Tucán y DJ (noche del 31 de diciembre al 1 de enero)",
+                  "en": "00:30 New Year’s Eve party with the Tucán orchestra and DJs (night of 31 December–1 January)",
+                  "de": "00:30 Silvesterparty mit dem Orchester Tucán und DJs (Nacht vom 31. Dezember auf den 1. Januar)",
+                  "fr": "00:30 Soirée du Nouvel An avec l’orchestre Tucán et des DJ (nuit du 31 décembre au 1er janvier)",
+                  "it": "00:30 Festa di Capodanno con l’orchestra Tucán e DJ (notte tra il 31 dicembre e il 1° gennaio)",
+                  "ru": "00:30 Новогодняя вечеринка с оркестром Tucán и диджеями (в ночь с 31 декабря на 1 января)",
+                  "uk": "00:30 Новорічна вечірка з оркестром Tucán та діджеями (у ніч з 31 грудня на 1 січня)"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_04",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2027-01-02",
+          "to": "2027-01-06"
+        },
+        "updateBadge": {
+          "key": "event_002_scheduled_04_mxxv9ic2_4e"
+        },
+        "override": {
+          "icon": "media/icons/Korona.png",
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Reyes Magos · Recinto Multiusos",
+                  "en": "Three Kings · Recinto Multiusos",
+                  "de": "Heilige Drei Könige · Recinto Multiusos",
+                  "fr": "Rois mages · Recinto Multiusos",
+                  "it": "Re Magi · Recinto Multiusos",
+                  "ru": "Три короля · Recinto Multiusos",
+                  "uk": "Три королі · Recinto Multiusos"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Celebración de la Noche de Reyes",
+                  "en": "Three Kings Night celebrations",
+                  "de": "Feierlichkeiten zur Dreikönigsnacht",
+                  "fr": "Célébration de la nuit des Rois mages",
+                  "it": "Celebrazione della notte dei Re Magi",
+                  "ru": "Празднование ночи Трёх королей",
+                  "uk": "Святкування ночі Трьох королів"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Miércoles, 6 de enero",
+                  "en": "Wednesday 6 January",
+                  "de": "Mittwoch, 6. Januar",
+                  "fr": "Mercredi 6 janvier",
+                  "it": "Mercoledì 6 gennaio",
+                  "ru": "Среда, 6 января",
+                  "uk": "Середа, 6 січня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "00:00 Discomóvil de la Noche de Reyes: Bandalay Laser Show (noche del 5 al 6 de enero)",
+                  "en": "00:00 Three Kings Night DJ party: Bandalay Laser Show (night of 5–6 January)",
+                  "de": "00:00 DJ-Party in der Dreikönigsnacht: Bandalay Laser Show (Nacht vom 5. auf den 6. Januar)",
+                  "fr": "00:00 Soirée DJ de la nuit des Rois mages : Bandalay Laser Show (nuit du 5 au 6 janvier)",
+                  "it": "00:00 Festa con DJ della notte dei Re Magi: Bandalay Laser Show (notte tra il 5 e il 6 gennaio)",
+                  "ru": "00:00 Дискотека в ночь Трёх королей: Bandalay Laser Show (в ночь с 5 на 6 января)",
+                  "uk": "00:00 Дискотека в ніч Трьох королів: Bandalay Laser Show (у ніч з 5 на 6 січня)"
                 }
               }
             ]
