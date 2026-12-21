@@ -70,8 +70,7 @@
         "priority": 0,
         "when": {
           "from": "2026-12-21",
-          "to": "2026-12-23",
-          "timeTo": "15:00"
+          "to": "2026-12-23"
         },
         "updateBadge": {
           "key": "event_001_scheduled_01_mxxu1ub6_1"
@@ -141,10 +140,8 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-23",
-          "to": "2026-12-24",
-          "timeFrom": "15:00",
-          "timeTo": "20:30"
+          "from": "2026-12-24",
+          "to": "2026-12-24"
         },
         "updateBadge": {
           "key": "event_001_scheduled_02_mxxu24gh_2"
@@ -214,10 +211,8 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-24",
-          "to": "2026-12-26",
-          "timeFrom": "20:30",
-          "timeTo": "21:00"
+          "from": "2026-12-25",
+          "to": "2026-12-26"
         },
         "updateBadge": {
           "key": "event_001_scheduled_03_mxxu2dpt_3"
@@ -287,10 +282,8 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-26",
-          "to": "2026-12-27",
-          "timeFrom": "21:00",
-          "timeTo": "15:15"
+          "from": "2026-12-27",
+          "to": "2026-12-27"
         },
         "updateBadge": {
           "key": "event_001_scheduled_04_mxxu2kez_4"
@@ -360,10 +353,8 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-27",
-          "to": "2026-12-30",
-          "timeFrom": "15:15",
-          "timeTo": "15:00"
+          "from": "2026-12-28",
+          "to": "2026-12-30"
         },
         "updateBadge": {
           "key": "event_001_scheduled_05_mxxu2rle_5"
@@ -433,9 +424,8 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2026-12-30",
-          "to": "2026-12-31",
-          "timeFrom": "15:00"
+          "from": "2026-12-31",
+          "to": "2026-12-31"
         },
         "updateBadge": {
           "key": "event_001_scheduled_06_mxxtglxu_3r"
@@ -506,8 +496,7 @@
         "priority": 0,
         "when": {
           "from": "2027-01-01",
-          "to": "2027-01-02",
-          "timeTo": "21:00"
+          "to": "2027-01-02"
         },
         "updateBadge": {
           "key": "event_001_scheduled_07_mxxudae2_7"
@@ -577,10 +566,8 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2027-01-02",
-          "to": "2026-12-03",
-          "timeFrom": "21:00",
-          "timeTo": "14:00"
+          "from": "2027-01-03",
+          "to": "2026-12-03"
         },
         "updateBadge": {
           "key": "event_001_scheduled_08_mxxude8x_8"
@@ -650,10 +637,8 @@
         "enabled": true,
         "priority": 0,
         "when": {
-          "from": "2027-01-03",
-          "to": "2027-01-06",
-          "timeFrom": "14:00",
-          "timeTo": "03:00"
+          "from": "2027-01-04",
+          "to": "2027-01-05"
         },
         "updateBadge": {
           "key": "event_001_scheduled_09_mxxudi8x_9"
