@@ -74,7 +74,7 @@
           "timeTo": "15:00"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_01_mxxspdvg_18"
+          "key": "event_001_scheduled_01_mxxu1ub6_1"
         },
         "override": {
           "card": {
@@ -132,7 +132,8 @@
                 }
               }
             ]
-          }
+          },
+          "icon": "media/icons/Cristmas.png"
         }
       },
       {
@@ -146,7 +147,7 @@
           "timeTo": "20:30"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_02_mxxsu8hd_1m"
+          "key": "event_001_scheduled_02_mxxu24gh_2"
         },
         "override": {
           "card": {
@@ -204,7 +205,8 @@
                 }
               }
             ]
-          }
+          },
+          "icon": "media/icons/Cristmas.png"
         }
       },
       {
@@ -218,7 +220,7 @@
           "timeTo": "21:00"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_03_mxxsywa5_20"
+          "key": "event_001_scheduled_03_mxxu2dpt_3"
         },
         "override": {
           "card": {
@@ -276,7 +278,8 @@
                 }
               }
             ]
-          }
+          },
+          "icon": "media/icons/Cristmas.png"
         }
       },
       {
@@ -290,7 +293,7 @@
           "timeTo": "15:15"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_04_mxxt2t49_2i"
+          "key": "event_001_scheduled_04_mxxu2kez_4"
         },
         "override": {
           "card": {
@@ -348,7 +351,8 @@
                 }
               }
             ]
-          }
+          },
+          "icon": "media/icons/Cristmas.png"
         }
       },
       {
@@ -362,7 +366,7 @@
           "timeTo": "15:00"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_05_mxxt6mnf_2w"
+          "key": "event_001_scheduled_05_mxxu2rle_5"
         },
         "override": {
           "card": {
@@ -420,7 +424,8 @@
                 }
               }
             ]
-          }
+          },
+          "icon": "media/icons/Cristmas.png"
         }
       },
       {
