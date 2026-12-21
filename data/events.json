@@ -7,14 +7,14 @@
     ],
     "updateBadge": {
       "enabled": true,
-      "key": "event_001_default_mxxtjtmd_46",
+      "key": "event_001_default_mxxuclzl_6",
       "anchor": [
         0.89,
         0.21
       ]
     },
     "default": {
-      "icon": "media/icons/Korona.png",
+      "icon": "media/icons/Cristmas.png",
       "iconSize": 48,
       "card": {
         "style": "event",
@@ -510,7 +510,7 @@
           "timeTo": "21:00"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_07_mxxtndgz_4k"
+          "key": "event_001_scheduled_07_mxxudae2_7"
         },
         "override": {
           "card": {
@@ -568,7 +568,8 @@
                 }
               }
             ]
-          }
+          },
+          "icon": "media/icons/Korona.png"
         }
       },
       {
@@ -582,7 +583,7 @@
           "timeTo": "14:00"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_08_mxxtqskt_4y"
+          "key": "event_001_scheduled_08_mxxude8x_8"
         },
         "override": {
           "card": {
@@ -640,7 +641,8 @@
                 }
               }
             ]
-          }
+          },
+          "icon": "media/icons/Korona.png"
         }
       },
       {
@@ -654,7 +656,7 @@
           "timeTo": "03:00"
         },
         "updateBadge": {
-          "key": "event_001_scheduled_09_mxxtvv90_5k"
+          "key": "event_001_scheduled_09_mxxudi8x_9"
         },
         "override": {
           "card": {
@@ -712,7 +714,8 @@
                 }
               }
             ]
-          }
+          },
+          "icon": "media/icons/Korona.png"
         }
       }
     ]
