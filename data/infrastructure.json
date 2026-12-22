@@ -587,7 +587,317 @@
           }
         ]
       }
-    }
+    },
+    "scheduled": [
+      {
+        "id": "scheduled_01",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2026-12-30",
+          "to": "2026-12-30"
+        },
+        "updateBadge": {
+          "key": "Meria_scheduled_01_mxxy67s6_8u",
+          "enabled": true,
+          "anchor": [
+            0.84,
+            0.18
+          ]
+        },
+        "override": {
+          "icon": "media/icons/Korona.png",
+          "card": {
+            "image": "media/cards/Meria_3k_card.jpg",
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Reyes Magos · Ayuntamiento",
+                  "en": "Three Kings · Ayuntamiento",
+                  "de": "Heilige Drei Könige · Ayuntamiento",
+                  "fr": "Rois mages · Ayuntamiento",
+                  "it": "Re Magi · Ayuntamiento",
+                  "ru": "Три короля · Ayuntamiento",
+                  "uk": "Три королі · Ayuntamiento"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Preparativos para la celebración de Reyes Magos",
+                  "en": "Preparations for the Three Kings celebration",
+                  "de": "Vorbereitungen für das Dreikönigsfest",
+                  "fr": "Préparatifs de la fête des Rois mages",
+                  "it": "Preparativi per la festa dei Re Magi",
+                  "ru": "Подготовка к празднику Трёх королей",
+                  "uk": "Підготовка до свята Трьох королів"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Miércoles, 30 de diciembre",
+                  "en": "Wednesday 30 December",
+                  "de": "Mittwoch, 30. Dezember",
+                  "fr": "Mercredi 30 décembre",
+                  "it": "Mercoledì 30 dicembre",
+                  "ru": "Среда, 30 декабря",
+                  "uk": "Середа, 30 грудня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "11:00–13:30 / 17:30–19:30 Entrega de regalos en el Ayuntamiento para que los Reyes Magos los entreguen durante la cabalgata",
+                  "en": "11:00–13:30 / 17:30–19:30 Drop off gifts at the Town Hall for the Three Kings to hand out during the parade",
+                  "de": "11:00–13:30 / 17:30–19:30 Geschenke im Rathaus abgeben, damit die Heiligen Drei Könige sie während des Umzugs überreichen können",
+                  "fr": "11:00–13:30 / 17:30–19:30 Dépôt des cadeaux à la mairie pour leur remise par les Rois mages pendant le défilé",
+                  "it": "11:00–13:30 / 17:30–19:30 Consegna dei regali in municipio affinché i Re Magi li distribuiscano durante la sfilata",
+                  "ru": "11:00–13:30 / 17:30–19:30 Приём подарков в мэрии для вручения Тремя королями во время праздничного шествия",
+                  "uk": "11:00–13:30 / 17:30–19:30 Приймання подарунків у мерії для вручення Трьома королями під час святкової ходи"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_02",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2027-01-02",
+          "to": "2027-01-02"
+        },
+        "updateBadge": {
+          "key": "Meria_scheduled_02_mxxy77du_91",
+          "enabled": true,
+          "anchor": [
+            0.82,
+            0.22
+          ]
+        },
+        "override": {
+          "card": {
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Reyes Magos · Ayuntamiento",
+                  "en": "Three Kings · Ayuntamiento",
+                  "de": "Heilige Drei Könige · Ayuntamiento",
+                  "fr": "Rois mages · Ayuntamiento",
+                  "it": "Re Magi · Ayuntamiento",
+                  "ru": "Три короля · Ayuntamiento",
+                  "uk": "Три королі · Ayuntamiento"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Preparativos para la celebración de Reyes Magos",
+                  "en": "Preparations for the Three Kings celebration",
+                  "de": "Vorbereitungen für das Dreikönigsfest",
+                  "fr": "Préparatifs de la fête des Rois mages",
+                  "it": "Preparativi per la festa dei Re Magi",
+                  "ru": "Подготовка к празднику Трёх королей",
+                  "uk": "Підготовка до свята Трьох королів"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Sábado, 2 de enero",
+                  "en": "Saturday 2 January",
+                  "de": "Samstag, 2. Januar",
+                  "fr": "Samedi 2 janvier",
+                  "it": "Sabato 2 gennaio",
+                  "ru": "Суббота, 2 января",
+                  "uk": "Субота, 2 січня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "11:00–13:30 / 17:30–19:30 Entrega de regalos en el Ayuntamiento para que los Reyes Magos los entreguen durante la cabalgata",
+                  "en": "11:00–13:30 / 17:30–19:30 Drop off gifts at the Town Hall for the Three Kings to hand out during the parade",
+                  "de": "11:00–13:30 / 17:30–19:30 Geschenke im Rathaus abgeben, damit die Heiligen Drei Könige sie während des Umzugs überreichen können",
+                  "fr": "11:00–13:30 / 17:30–19:30 Dépôt des cadeaux à la mairie pour leur remise par les Rois mages pendant le défilé",
+                  "it": "11:00–13:30 / 17:30–19:30 Consegna dei regali in municipio affinché i Re Magi li distribuiscano durante la sfilata",
+                  "ru": "11:00–13:30 / 17:30–19:30 Приём подарков в мэрии для вручения Тремя королями во время праздничного шествия",
+                  "uk": "11:00–13:30 / 17:30–19:30 Приймання подарунків у мерії для вручення Трьома королями під час святкової ходи"
+                }
+              }
+            ],
+            "image": "media/cards/Meria_3k_card.jpg"
+          },
+          "icon": "media/icons/Korona.png"
+        }
+      },
+      {
+        "id": "scheduled_03",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2027-01-04",
+          "to": "2027-01-04"
+        },
+        "updateBadge": {
+          "key": "Meria_scheduled_03_mxxy84bq_98",
+          "enabled": true,
+          "anchor": [
+            0.87,
+            0.2
+          ]
+        },
+        "override": {
+          "icon": "media/icons/Korona.png",
+          "card": {
+            "image": "media/cards/Meria_3k_card.jpg",
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Reyes Magos · Ayuntamiento",
+                  "en": "Three Kings · Ayuntamiento",
+                  "de": "Heilige Drei Könige · Ayuntamiento",
+                  "fr": "Rois mages · Ayuntamiento",
+                  "it": "Re Magi · Ayuntamiento",
+                  "ru": "Три короля · Ayuntamiento",
+                  "uk": "Три королі · Ayuntamiento"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Preparativos para la celebración de Reyes Magos",
+                  "en": "Preparations for the Three Kings celebration",
+                  "de": "Vorbereitungen für das Dreikönigsfest",
+                  "fr": "Préparatifs de la fête des Rois mages",
+                  "it": "Preparativi per la festa dei Re Magi",
+                  "ru": "Подготовка к празднику Трёх королей",
+                  "uk": "Підготовка до свята Трьох королів"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Lunes, 4 de enero",
+                  "en": "Monday 4 January",
+                  "de": "Montag, 4. Januar",
+                  "fr": "Lundi 4 janvier",
+                  "it": "Lunedì 4 gennaio",
+                  "ru": "Понедельник, 4 января",
+                  "uk": "Понеділок, 4 січня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "11:00–13:30 / 17:30–19:30 Entrega de regalos en el Ayuntamiento para que los Reyes Magos los entreguen durante la cabalgata",
+                  "en": "11:00–13:30 / 17:30–19:30 Drop off gifts at the Town Hall for the Three Kings to hand out during the parade",
+                  "de": "11:00–13:30 / 17:30–19:30 Geschenke im Rathaus abgeben, damit die Heiligen Drei Könige sie während des Umzugs überreichen können",
+                  "fr": "11:00–13:30 / 17:30–19:30 Dépôt des cadeaux à la mairie pour leur remise par les Rois mages pendant le défilé",
+                  "it": "11:00–13:30 / 17:30–19:30 Consegna dei regali in municipio affinché i Re Magi li distribuiscano durante la sfilata",
+                  "ru": "11:00–13:30 / 17:30–19:30 Приём подарков в мэрии для вручения Тремя королями во время праздничного шествия",
+                  "uk": "11:00–13:30 / 17:30–19:30 Приймання подарунків у мерії для вручення Трьома королями під час святкової ходи"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "scheduled_04",
+        "enabled": true,
+        "priority": 0,
+        "when": {
+          "from": "2027-01-05",
+          "to": "2027-01-05"
+        },
+        "updateBadge": {
+          "key": "Meria_scheduled_04_mxxy9b4d_9f",
+          "enabled": true,
+          "anchor": [
+            0.81,
+            0.18
+          ]
+        },
+        "override": {
+          "icon": "media/icons/Korona.png",
+          "card": {
+            "image": "media/cards/Meria_3k_card.jpg",
+            "blocks": [
+              {
+                "type": "text",
+                "style": "S1",
+                "text": {
+                  "es": "Reyes Magos · Ayuntamiento",
+                  "en": "Three Kings · Ayuntamiento",
+                  "de": "Heilige Drei Könige · Ayuntamiento",
+                  "fr": "Rois mages · Ayuntamiento",
+                  "it": "Re Magi · Ayuntamiento",
+                  "ru": "Три короля · Ayuntamiento",
+                  "uk": "Три королі · Ayuntamiento"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Celebración de Reyes Magos",
+                  "en": "Three Kings celebration",
+                  "de": "Feier zum Dreikönigsfest",
+                  "fr": "Célébration de la fête des Rois mages",
+                  "it": "Celebrazione della festa dei Re Magi",
+                  "ru": "Празднование Дня Трёх королей",
+                  "uk": "Святкування Дня Трьох королів"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S2",
+                "text": {
+                  "es": "Martes, 5 de enero",
+                  "en": "Tuesday 5 January",
+                  "de": "Dienstag, 5. Januar",
+                  "fr": "Mardi 5 janvier",
+                  "it": "Martedì 5 gennaio",
+                  "ru": "Вторник, 5 января",
+                  "uk": "Вівторок, 5 січня"
+                }
+              },
+              {
+                "type": "text",
+                "style": "S3",
+                "text": {
+                  "es": "18:00 Recepción de Sus Majestades los Reyes Magos en el Ayuntamiento y saludo a los vecinos. A continuación, cabalgata por las calles del municipio, desde la calle Leoncio Serrano hasta la Plaza Mayor",
+                  "en": "18:00 Reception of the Three Kings at the Town Hall and greetings to residents, followed by a parade through town from Calle Leoncio Serrano to Plaza Mayor",
+                  "de": "18:00 Empfang der Heiligen Drei Könige im Rathaus und Begrüßung der Einwohner. Anschließend Umzug durch die Straßen der Stadt von der Calle Leoncio Serrano bis zur Plaza Mayor",
+                  "fr": "18:00 Accueil des Rois mages à la mairie et salut aux habitants, suivi du défilé dans les rues de la ville, de la Calle Leoncio Serrano à la Plaza Mayor",
+                  "it": "18:00 Accoglienza dei Re Magi in municipio e saluto agli abitanti. A seguire, sfilata per le vie del paese, da Calle Leoncio Serrano a Plaza Mayor",
+                  "ru": "18:00 Торжественный приём Трёх королей в мэрии и приветствие жителей. Затем праздничное шествие по улицам города от Calle Leoncio Serrano до Plaza Mayor",
+                  "uk": "18:00 Урочиста зустріч Трьох королів у мерії та вітання мешканців. Потім святкова хода вулицями міста від Calle Leoncio Serrano до Plaza Mayor"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
   },
   {
     "id": "CentroIntegralDeMayores",
@@ -1790,7 +2100,7 @@
         "priority": 0,
         "when": {
           "from": "2026-12-07",
-          "to": "2026-12-11"
+          "to": "2026-12-13"
         },
         "updateBadge": {
           "key": "CampoDeFutbol_scheduled_04_mvpjz3f6_f",
@@ -1809,7 +2119,7 @@
                 "type": "text",
                 "style": "S1",
                 "text": {
-                  "es": "11.12.2026 · 21:15"
+                  "es": "13.12.2026 · 16:00"
                 }
               },
               {
