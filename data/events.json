@@ -1118,5 +1118,171 @@
       "from": "2026-12-21",
       "to": "2027-01-05"
     }
+  },
+  {
+    "id": "event_004",
+    "coordinates": [
+      0.135473,
+      40.0938644
+    ],
+    "updateBadge": {
+      "enabled": true,
+      "key": "event_004_default_my0m2eg5_13",
+      "anchor": [
+        0.95,
+        0.11
+      ]
+    },
+    "default": {
+      "icon": "media/icons/Ovc.png",
+      "iconSize": 48,
+      "card": {
+        "style": "event",
+        "blocks": [
+          {
+            "type": "text",
+            "style": "S1",
+            "text": {
+              "es": "Talismán de la suerte 2027",
+              "en": "Good Luck Talisman 2027",
+              "de": "Glückstalisman 2027",
+              "fr": "Talisman porte-bonheur 2027",
+              "it": "Talismano portafortuna 2027",
+              "ru": "Талисман удачи 2027",
+              "uk": "Талісман удачі 2027"
+            }
+          },
+          {
+            "type": "text",
+            "style": "S3",
+            "text": {
+              "es": "Figuras artesanales de colección. Un regalo original para Navidad y Reyes y un símbolo de prosperidad para todo el año",
+              "en": "Handcrafted collectible figurines. An original gift for Christmas and Three Kings Day and a symbol of prosperity throughout the year",
+              "de": "Handgefertigte Sammlerfiguren. Ein originelles Geschenk zu Weihnachten und zum Dreikönigsfest sowie ein Symbol für Wohlstand das ganze Jahr über",
+              "fr": "Figurines artisanales de collection. Un cadeau original pour Noël et l’Épiphanie et un symbole de prospérité pour toute l’année",
+              "it": "Statuette artigianali da collezione. Un regalo originale per Natale e l’Epifania e un simbolo di prosperità per tutto l’anno",
+              "ru": "Коллекционные фигурки ручной работы. Оригинальный подарок на Рождество и праздник Трёх королей, символ благополучия на весь год",
+              "uk": "Колекційні фігурки ручної роботи. Оригінальний подарунок на Різдво та свято Трьох королів, символ добробуту на весь рік"
+            }
+          },
+          {
+            "type": "text",
+            "style": "S3",
+            "text": {
+              "es": "17 cm · 50 € por figura\nDisponible en Oropesa del Mar",
+              "en": "17 cm · €50 per figurine\nAvailable in Oropesa del Mar",
+              "de": "17 cm · 50 € pro Figur\nErhältlich in Oropesa del Mar",
+              "fr": "17 cm · 50 € par figurine\nDisponible à Oropesa del Mar",
+              "it": "17 cm · 50 € a statuetta\nDisponibile a Oropesa del Mar",
+              "ru": "17 см · 50 € за фигурку\nМожно приобрести в Оропеса-дель-Мар",
+              "uk": "17 см · 50 € за фігурку\nМожна придбати в Оропеса-дель-Мар"
+            }
+          },
+          {
+            "type": "text",
+            "style": "S2",
+            "text": {
+              "es": "Pedidos por WhatsApp: +34 670 327 657",
+              "en": "Orders via WhatsApp: +34 670 327 657",
+              "de": "Bestellungen per WhatsApp: +34 670 327 657",
+              "fr": "Commandes par WhatsApp : +34 670 327 657",
+              "it": "Ordini via WhatsApp: +34 670 327 657",
+              "ru": "Заказы через WhatsApp: +34 670 327 657",
+              "uk": "Замовлення через WhatsApp: +34 670 327 657"
+            }
+          }
+        ],
+        "image": "media/cards/Ovc_card.jpg"
+      }
+    },
+    "active": true,
+    "visible": true,
+    "availability": {
+      "from": "2026-12-23",
+      "to": "2027-02-07"
+    }
+  },
+  {
+    "id": "event_004_copy_001",
+    "coordinates": [
+      0.1518452,
+      40.1056821
+    ],
+    "updateBadge": {
+      "enabled": true,
+      "key": "event_004_copy_001_default_1",
+      "anchor": [
+        0.95,
+        0.11
+      ]
+    },
+    "default": {
+      "icon": "media/icons/Ovc.png",
+      "iconSize": 48,
+      "card": {
+        "style": "event",
+        "blocks": [
+          {
+            "type": "text",
+            "style": "S1",
+            "text": {
+              "es": "Talismán de la suerte 2027",
+              "en": "Good Luck Talisman 2027",
+              "de": "Glückstalisman 2027",
+              "fr": "Talisman porte-bonheur 2027",
+              "it": "Talismano portafortuna 2027",
+              "ru": "Талисман удачи 2027",
+              "uk": "Талісман удачі 2027"
+            }
+          },
+          {
+            "type": "text",
+            "style": "S3",
+            "text": {
+              "es": "Figuras artesanales de colección. Un regalo original para Navidad y Reyes y un símbolo de prosperidad para todo el año",
+              "en": "Handcrafted collectible figurines. An original gift for Christmas and Three Kings Day and a symbol of prosperity throughout the year",
+              "de": "Handgefertigte Sammlerfiguren. Ein originelles Geschenk zu Weihnachten und zum Dreikönigsfest sowie ein Symbol für Wohlstand das ganze Jahr über",
+              "fr": "Figurines artisanales de collection. Un cadeau original pour Noël et l’Épiphanie et un symbole de prospérité pour toute l’année",
+              "it": "Statuette artigianali da collezione. Un regalo originale per Natale e l’Epifania e un simbolo di prosperità per tutto l’anno",
+              "ru": "Коллекционные фигурки ручной работы. Оригинальный подарок на Рождество и праздник Трёх королей, символ благополучия на весь год",
+              "uk": "Колекційні фігурки ручної роботи. Оригінальний подарунок на Різдво та свято Трьох королів, символ добробуту на весь рік"
+            }
+          },
+          {
+            "type": "text",
+            "style": "S3",
+            "text": {
+              "es": "17 cm · 50 € por figura\nDisponible en Oropesa del Mar",
+              "en": "17 cm · €50 per figurine\nAvailable in Oropesa del Mar",
+              "de": "17 cm · 50 € pro Figur\nErhältlich in Oropesa del Mar",
+              "fr": "17 cm · 50 € par figurine\nDisponible à Oropesa del Mar",
+              "it": "17 cm · 50 € a statuetta\nDisponibile a Oropesa del Mar",
+              "ru": "17 см · 50 € за фигурку\nМожно приобрести в Оропеса-дель-Мар",
+              "uk": "17 см · 50 € за фігурку\nМожна придбати в Оропеса-дель-Мар"
+            }
+          },
+          {
+            "type": "text",
+            "style": "S2",
+            "text": {
+              "es": "Pedidos por WhatsApp: +34 670 327 657",
+              "en": "Orders via WhatsApp: +34 670 327 657",
+              "de": "Bestellungen per WhatsApp: +34 670 327 657",
+              "fr": "Commandes par WhatsApp : +34 670 327 657",
+              "it": "Ordini via WhatsApp: +34 670 327 657",
+              "ru": "Заказы через WhatsApp: +34 670 327 657",
+              "uk": "Замовлення через WhatsApp: +34 670 327 657"
+            }
+          }
+        ],
+        "image": "media/cards/Ovc_card.jpg"
+      }
+    },
+    "active": true,
+    "visible": true,
+    "availability": {
+      "from": "2026-12-23",
+      "to": "2027-02-07"
+    }
   }
 ]
