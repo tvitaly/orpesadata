@@ -898,7 +898,7 @@
         "priority": 0,
         "when": {
           "from": "2026-12-26",
-          "to": "2026-12-01"
+          "to": "2027-01-01"
         },
         "updateBadge": {
           "key": "event_002_scheduled_03_mxxv5vop_3l"
